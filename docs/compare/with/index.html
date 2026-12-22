@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vesper night trains</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b0d2a">
+<link rel="preload" href="fonts/BigShoulders.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="sky" aria-hidden="true"></div>
+<div class="shade" aria-hidden="true"></div>
+<canvas id="land" aria-hidden="true"></canvas>
+<header>
+  <a class="logo" href="#top">Vesper</a>
+  <nav><a href="#departures">Departures</a><a href="#cabins">Cabins</a><a href="#onboard">On board</a><a href="#questions">Questions</a></nav>
+  <span class="clock" aria-hidden="true"><b id="clock">20:14</b></span>
+  <a class="btn" href="#book">Book a bed</a>
+</header>
+<main>
+<section class="hero" id="top">
+  <h1><span>Fall asleep in Oslo.</span> <span>Wake up in Hamburg.</span></h1>
+  <div class="intro">
+    <p>Vesper runs night trains between four northern cities. You get a real bed, breakfast, and your morning back.</p>
+    <div class="actions"><a class="btn" href="#book">Book a bed</a><a class="text-link" href="#departures">See tonight’s trains</a></div>
+  </div>
+</section>
+<section id="departures">
+  <h2>Tonight’s departures</h2>
+  <p class="sub">Four trains, all leaving after dinner.</p>
+  <div class="board"><table>
+    <thead><tr><th>Leaves</th><th>From</th><th>To</th><th>Arrives</th><th>Platform</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td data-n="5">20:14</td><td data-n="10">Oslo</td><td data-n="10">Hamburg</td><td data-n="5">07:52</td><td data-n="2">4</td><td data-n="11">On time</td></tr>
+      <tr class="now"><td data-n="5">20:50</td><td data-n="10">Stockholm</td><td data-n="10">Copenhagen</td><td data-n="5">06:35</td><td data-n="2">11</td><td data-n="11">Boarding</td></tr>
+      <tr><td data-n="5">21:25</td><td data-n="10">Copenhagen</td><td data-n="10">Stockholm</td><td data-n="5">07:10</td><td data-n="2">8</td><td data-n="11">On time</td></tr>
+      <tr class="late"><td data-n="5">22:05</td><td data-n="10">Hamburg</td><td data-n="10">Oslo</td><td data-n="5">09:40</td><td data-n="2">12</td><td data-n="11">10 min late</td></tr>
+    </tbody></table></div>
+</section>
+<section id="cabins">
+  <h2>Pick how you sleep</h2>
+  <p class="sub">Prices are per person, one way, breakfast included.</p>
+  <div class="car-wrap" tabindex="0" role="group" aria-label="Pick how you sleep"><div class="car">
+    <article class="cabin">
+      <button class="window" aria-label="Seat lamp" aria-pressed="false"><svg viewBox="0 0 320 220" aria-hidden="true"><rect class="wall" width="320" height="220"/><g class="glow"><path d="M232 40 L120 220 L320 220 L320 80 Z"/></g><path class="lamp" d="M226 22h22l8 20h-38z"/><path class="a" d="M92 178c-10-44-16-86-8-112 4-13 26-13 31 0 7 24 9 62 17 84l72 2c16 1 20 26 4 28l-100 4c-9 0-14-1-16-6z"/><path class="b" d="M112 146c34-13 74-10 102 5l22 50c-38 9-92 9-128-2z"/><path class="c" d="M104 188h8v32h-8zM196 188h8v32h-8z"/></svg><i></i></button>
+      <h3>Seat</h3><p class="price">€49</p><p>A wide seat that leans back, with a blanket and a socket.</p></article>
+    <article class="cabin">
+      <button class="window" aria-label="Shared cabin lamp" aria-pressed="false"><svg viewBox="0 0 320 220" aria-hidden="true"><rect class="wall" width="320" height="220"/><g class="glow"><path d="M60 26 L10 220 L290 220 L120 26 Z"/></g><path class="lamp" d="M78 12h24l8 16H70z"/><path class="c" d="M20 98h280v9H20zM20 190h280v9H20z"/><path class="a" d="M28 74h52c10 0 10 24 0 24H28zM28 166h52c10 0 10 24 0 24H28z"/><path class="b" d="M88 78c60-16 150-8 206 6v14H88zM88 170c60-16 150-8 206 6v14H88z"/><path class="c" d="M262 40h6v180h-6zM290 40h6v180h-6zM262 66h34v5h-34zM262 122h34v5h-34zM262 152h34v5h-34z"/></svg><i></i></button>
+      <h3>Shared cabin</h3><p class="price">€89</p><p>A bunk in a four-bed cabin, with a curtain, a lamp and a lock.</p></article>
+    <article class="cabin">
+      <button class="window" aria-label="Private cabin lamp" aria-pressed="false"><svg viewBox="0 0 320 220" aria-hidden="true"><rect class="wall" width="320" height="220"/><g class="glow"><path d="M88 60 L0 220 L230 220 L112 60 Z"/></g><path class="lamp" d="M88 40h24l10 22H78z"/><path class="c" d="M98 0h4v40h-4zM12 184h196v12H12z"/><path class="a" d="M20 142h56c12 0 12 42 0 42H20z"/><path class="b" d="M70 152c40-20 96-16 136 4v28H70z"/><path class="c" d="M232 124h72l-8 26h-56zM264 150h8v70h-8z"/><path class="a" d="M242 40h52v60h-52z"/></svg><i></i></button>
+      <h3>Private cabin</h3><p class="price">€169</p><p>A cabin for one or two, with a washbasin and a door that shuts.</p></article>
+  </div></div>
+</section>
+<section id="onboard">
+  <h2>What’s on board</h2>
+  <p class="sub">Small things that matter at two in the morning.</p>
+  <ul class="things">
+    <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M10 2v2" /> <path pathLength="1" d="M14 2v2" /> <path pathLength="1" d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1" /> <path pathLength="1" d="M6 2v2" /></svg><h3>Breakfast at your door</h3><p>Coffee, bread and fruit, 45 minutes before you arrive.</p></li>
+    <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="m4 4 2.5 2.5" /> <path pathLength="1" d="M13.5 6.5a4.95 4.95 0 0 0-7 7" /> <path pathLength="1" d="M15 5 5 15" /> <path pathLength="1" d="M14 17v.01" /> <path pathLength="1" d="M10 16v.01" /> <path pathLength="1" d="M13 13v.01" /> <path pathLength="1" d="M16 10v.01" /> <path pathLength="1" d="M11 20v.01" /> <path pathLength="1" d="M17 14v.01" /> <path pathLength="1" d="M20 11v.01" /></svg><h3>Hot showers</h3><p>One in every sleeping car. Towels are free.</p></li>
+    <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M12 17.5v-2.672a2 2 0 0 0-.586-1.414l-2.006-2.006a.5.5 0 0 1 .053-.754l3.116-2.337a.5.5 0 0 1 .716.123l1.113 1.67a2 2 0 0 0 1.664.89H17" /> <circle pathLength="1" cx="16" cy="5" r="1" fill="currentColor" /> <circle pathLength="1" cx="18.5" cy="17.5" r="3.5" /> <circle pathLength="1" cx="5.5" cy="17.5" r="3.5" /></svg><h3>Room for bikes</h3><p>Bikes and skis travel free if you book a space.</p></li>
+    <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M18 5h4" /> <path pathLength="1" d="M20 3v4" /> <path pathLength="1" d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></svg><h3>Quiet after ten</h3><p>Lights go down and announcements stop until six.</p></li>
+    <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M12 20h.01" /> <path pathLength="1" d="M2 8.82a15 15 0 0 1 20 0" /> <path pathLength="1" d="M5 12.859a10 10 0 0 1 14 0" /> <path pathLength="1" d="M8.5 16.429a5 5 0 0 1 7 0" /></svg><h3>Wi-Fi and sockets</h3><p>At every seat and beside every bed.</p></li>
+    <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M11.25 16.25h1.5L12 17z" /> <path pathLength="1" d="M16 14v.5" /> <path pathLength="1" d="M4.42 11.247A13.2 13.2 0 0 0 4 14.556C4 18.728 7.582 21 12 21s8-2.272 8-6.444a11.7 11.7 0 0 0-.493-3.309" /> <path pathLength="1" d="M8 14v.5" /> <path pathLength="1" d="M8.5 8.5c-.384 1.05-1.083 2.028-2.344 2.5-1.931.722-3.576-.297-3.656-1-.113-.994 1.177-6.53 4-7 1.923-.321 3.651.845 3.651 2.235A7.5 7.5 0 0 1 14 5.277c0-1.39 1.844-2.598 3.767-2.277 2.823.47 4.113 6.006 4 7-.08.703-1.725 1.722-3.656 1-1.261-.472-1.855-1.45-2.239-2.5" /></svg><h3>Dogs can come</h3><p>In private cabins, with their own blanket.</p></li>
+  </ul>
+</section>
+<section id="questions">
+  <div class="panel"><div><h2>Before you book</h2><p class="sub">The things people ask us most.</p></div>
+  <div class="qa">
+    <details open><summary>Can I change my ticket?</summary><p>Yes, free of charge until noon on the day you travel.</p></details>
+    <details><summary>Do I have to share with strangers?</summary><p>Only in a shared cabin. You can ask for a women-only one.</p></details>
+    <details><summary>What if the train is late?</summary><p>If we arrive more than an hour late, you get half your fare back.</p></details>
+    <details><summary>Is there room for luggage?</summary><p>Two large bags each, under the bed or by the door.</p></details>
+  </div></div>
+</section>
+<section class="cta" id="book">
+  <h2>Tonight’s beds are still open</h2>
+  <p class="sub">Be on the platform ten minutes before we leave.</p>
+  <a class="btn" href="#book">Book a bed</a>
+  <footer>Vesper is a made-up company for this example.</footer>
+</section>
+</main>
+<script type="module" src="main.js"></script>
+</body>
+</html>

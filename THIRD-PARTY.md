@@ -52,3 +52,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ```
+
+## The website
+
+The website in `docs/` is in the repository but not in `neotools.zip`. It uses these parts, and their full licences are in `docs/licences/`:
+
+- Paper Shaders (Apache-2.0): the sky on the example page
+- Kokonut UI (MIT): the split-flap board, adapted from React to plain JavaScript
+- Big Shoulders, Familjen Grotesk, Space Grotesk and IBM Plex (SIL Open Font License 1.1)
+- Lucide (ISC): icons
+- Kenney Interface Sounds (CC0): the lamp click

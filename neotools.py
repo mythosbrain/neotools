@@ -248,7 +248,7 @@ def cmd_doctor(a):
 # ------------------------------------------------------------------ make the shareable download
 SHIP = ["neotools.py", "README.md", "libraries.json", "manifest.csv", "index.html", "Start neotools.command", "Start neotools.bat", "THIRD-PARTY.md",
         "dashboard/index.html", "dashboard/styles.css", "dashboard/server.py", "dashboard/scan.py", "dashboard/serve.sh", "dashboard/ui-icons.json",
-        "docs", "tests/smoke.py", "dashboard/js", "dashboard/lab", "dashboard/mcp", "neotools-mcp/server.py", "neotools-mcp/kit.py", "neotools-mcp/README.md"]
+        "docs/live.jpg", "docs/skills.jpg", "tests/smoke.py", "dashboard/js", "dashboard/lab", "dashboard/mcp", "neotools-mcp/server.py", "neotools-mcp/kit.py", "neotools-mcp/README.md"]
 def cmd_pack(a):
     files = []
     for s in SHIP + (["LICENSE"] if os.path.isfile(os.path.join(ROOT, "LICENSE")) else []):

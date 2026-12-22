@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>neotools: better parts for your AI agent</title>
+<meta name="description" content="201 free libraries of skills, components, icons, fonts and effects in one folder on your computer. One short prompt teaches any AI agent to use it.">
+<meta name="theme-color" content="#1d3b8b">
+<meta property="og:title" content="neotools: better parts for your AI agent">
+<meta property="og:description" content="Free skills, components, icons, fonts and effects in one folder, with one short prompt for any agent.">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="home.css">
+</head>
+<body>
+<header class="bar">
+  <a class="mark" href="#"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" /> <path d="m3.3 7 8.7 5 8.7-5" /> <path d="M12 22V12" /></svg></span>neotools</a>
+  <a class="hide" href="compare/">With and without</a>
+  <a class="hide" href="https://github.com/mythosbrain/neotools">GitHub</a>
+  <a class="btn" href="#start">Get neotools</a>
+</header>
+<main>
+<div class="story" id="story">
+  <div class="rail"><div class="scene"><canvas id="tiles" aria-hidden="true"></canvas></div></div>
+  <section class="beat hero">
+    <h1><span><i>Give your</i></span> <span><i>agent better</i></span> <span><i>parts.</i></span></h1>
+    <p class="lede">neotools puts free skills, components, icons, fonts and effects in one folder on your computer. One short prompt teaches any AI agent to use it.</p>
+    <p class="actions"><a class="btn" href="#start">Get neotools</a><a class="btn quiet" href="compare/">See the difference</a></p>
+  </section>
+  <section class="beat">
+    <h2>201 libraries, one folder.</h2>
+    <p class="lede">Start with 36 of them, 162 MB. Take all of them if you have 7 GB to spare. Each one arrives from its own project, with its licence and credit beside it.</p>
+  </section>
+  <section class="beat">
+    <h2>Your agent builds with it.</h2>
+    <p class="lede">This night train page uses six parts from the folder: a moving sky, a departure board, two fonts, a set of icons and the click of a lamp.</p>
+  </section>
+</div>
+
+<section class="versus">
+  <div class="v-text"><h2>Same words. Different parts.</h2><p class="lede">Claude built this page twice, with and without neotools. Move across the picture, then open the real pages and drag the line yourself.</p><a class="btn" href="compare/">Compare the two pages</a></div>
+  <a class="v-stage" href="compare/" aria-label="Compare the two pages">
+    <img src="img/without.webp" width="1280" height="720" alt="The page without neotools: a purple banner with centred white text" loading="lazy">
+    <img class="v-with" src="img/with.webp" width="1280" height="720" alt="The page with neotools: a dusk sky, huge lettering and a lit night train" loading="lazy">
+    <span class="v-line"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 7-5 5 5 5" /> <path d="m15 7 5 5-5 5" /></svg></span></span>
+  </a>
+</section>
+
+<section class="prompt" id="prompt">
+  <div><h2>Pick skills. The prompt writes itself.</h2>
+    <p class="lede">A skill is a page of instructions that makes an agent good at one thing. Switch some on and watch the prompt change.</p>
+    <ul class="skills" id="skills"></ul></div>
+  <div class="paper"><p class="paper-top">Mini prompt</p><pre id="prompt-text" aria-live="polite"></pre></div>
+</section>
+
+<section class="live">
+  <div class="card" id="card" data-state="working">
+    <header><h3>Claude Code</h3><span class="muted">in northwind-site</span><span class="st"><i></i><b id="lv-state">Working</b></span></header>
+    <p class="task">Building the pricing page</p>
+    <p class="note" id="lv-note"></p>
+    <div class="flag-row" id="lv-flags"></div>
+    <h4>Using now</h4><div class="uses" id="lv-uses"></div>
+    <ol id="lv-log"></ol>
+  </div>
+  <div><h2>See what your agent is using.</h2>
+    <p class="lede">The Live page on your own dashboard shows the task, the skills and the parts in use. The agent raises a flag when it’s blocked, so you know when it needs you.</p>
+    <p class="lede small">This is a replay with example data. Live sees what goes through neotools and the flags agents set. Nothing leaves your computer.</p></div>
+</section>
+
+<section class="start" id="start">
+  <h2>Three steps to start</h2>
+  <ol>
+    <li><h3>Download it</h3><p>Unzip it anywhere. You need Python 3.8 or newer, and nothing else.</p><a class="btn" href="https://github.com/mythosbrain/neotools/archive/refs/heads/main.zip">Download the ZIP</a></li>
+    <li><h3>Run one command</h3><p>In the unzipped folder. It asks what to download, then opens the dashboard.</p><button class="cmd" data-copy="python3 neotools.py start"><code>python3 neotools.py start</code><span>Copy</span></button></li>
+    <li><h3>Paste the mini prompt</h3><p>Copy it from the dashboard into Claude Code, Codex, Cursor or any agent that can read files here.</p></li>
+  </ol>
+  <p class="hint">Tested on macOS only so far. It is written to work on Windows and Linux too. If something breaks, <a href="https://github.com/mythosbrain/neotools/issues">tell us on GitHub</a>.</p>
+</section>
+</main>
+<footer class="site-foot"><p>neotools is free and MIT licensed. The libraries it downloads keep their own licences. This page uses Space Grotesk, IBM Plex and Lucide from the folder; <a href="https://github.com/mythosbrain/neotools/tree/main/docs/licences">see their licences</a>.</p><a href="compare/">With and without</a><a href="https://github.com/mythosbrain/neotools">GitHub</a></footer>
+<script type="module" src="tiles.js"></script>
+<script type="module" src="home.js"></script>
+</body>
+</html>

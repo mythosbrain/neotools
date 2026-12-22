@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>With and without neotools</title>
+<meta name="description" content="One brief, built twice by the same AI agent. Drag the line to compare the page made without neotools and the page made with it.">
+<meta name="theme-color" content="#1d3b8b">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="compare.css">
+</head>
+<body>
+<header class="bar">
+  <a class="mark" href="../"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" /> <path d="m3.3 7 8.7 5 8.7-5" /> <path d="M12 22V12" /></svg></span>neotools</a>
+  <a class="hide" href="../">Home</a>
+  <a class="hide" href="https://github.com/mythosbrain/neotools">GitHub</a>
+  <a class="btn" href="../#start">Get neotools</a>
+</header>
+<main>
+  <div class="top">
+    <h1>One brief, built twice.</h1>
+    <p class="lede">Claude made both pages from the same words. Only the right side could use neotools. Drag the line, and scroll inside the page.</p>
+  </div>
+
+  <div class="stage" id="stage">
+    <iframe id="without" src="without/" title="The page built without neotools" loading="eager"></iframe>
+    <iframe id="with" src="with/" title="The page built with neotools" loading="eager"></iframe>
+    <span class="tag left" id="tagL">Without neotools</span>
+    <span class="tag right" id="tagR">With neotools</span>
+    <div class="slider" id="slider" role="slider" tabindex="0" aria-label="Comparison line" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="Half and half">
+      <span class="grip"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 7-5 5 5 5M15 7l5 5-5 5"/></svg></span>
+    </div>
+  </div>
+  <div class="controls">
+    <button class="btn" id="play"><span>Play the comparison</span></button>
+    <div class="seg" role="group" aria-label="Show">
+      <button data-to="100">Without</button><button data-to="50" aria-pressed="true">Both</button><button data-to="0">With</button>
+    </div>
+    <p>Open one on its own: <a href="without/">without</a> or <a href="with/">with</a></p>
+  </div>
+
+  <section class="brief">
+    <h2>The brief</h2>
+    <blockquote>Make a page for Vesper, an overnight train company. Show tonight’s departures, three ways to sleep with prices, what’s on board, common questions and a button to book.</blockquote>
+  </section>
+
+  <section class="parts">
+    <h2>What the right side took from the library</h2>
+    <ul>
+      <li><h3>The sky</h3><p>A mesh gradient that goes from dusk to midnight to sunrise as you scroll.</p><p class="src"><a href="https://github.com/paper-design/shaders">Paper Shaders</a><span>Apache-2.0</span></p></li>
+      <li><h3>The departure board</h3><p>Letters that flip through the alphabet, adapted from a React component to plain JavaScript.</p><p class="src"><a href="https://github.com/kokonut-labs/kokonutui">Kokonut UI</a><span>MIT</span></p></li>
+      <li><h3>The headlines</h3><p>Big Shoulders, a condensed font with every weight in one file. It grows from thin to heavy on load.</p><p class="src"><a href="https://github.com/google/fonts/tree/main/ofl/bigshoulders">Google Fonts</a><span>OFL</span></p></li>
+      <li><h3>The reading text</h3><p>Familjen Grotesk, a Swedish typeface, for a company that leaves from Oslo and Stockholm.</p><p class="src"><a href="https://github.com/google/fonts/tree/main/ofl/familjengrotesk">Google Fonts</a><span>OFL</span></p></li>
+      <li><h3>The icons</h3><p>Six line icons that draw themselves, in place of emoji.</p><p class="src"><a href="https://lucide.dev">Lucide</a><span>ISC</span></p></li>
+      <li><h3>The lamp switch</h3><p>Press a cabin window. The click is a recorded switch sound.</p><p class="src"><a href="https://kenney.nl">Kenney</a><span>CC0</span></p></li>
+    </ul>
+  </section>
+
+  <section class="fair">
+    <h2>What this does and doesn’t show</h2>
+    <div>
+      <p>The text and the order of the sections are the same on both sides. The left page is a normal first answer: it works on phones, it’s readable, and nothing was made worse on purpose.</p>
+      <p>The landscape, the train and the cabins on the right were drawn in code for this page. neotools didn’t supply them. What it supplied is the list above, already on the computer, with each licence attached.</p>
+      <p>It’s one example, made to be compared, not a benchmark. Your results depend on your agent and what you ask for.</p>
+    </div>
+  </section>
+
+  <section class="end">
+    <h2>Try it on your own page</h2>
+    <a class="btn" href="../#start">Get neotools</a>
+  </section>
+</main>
+<footer class="site-foot"><p>Vesper is a made-up company. Licences for every borrowed part are in the <a href="https://github.com/mythosbrain/neotools/tree/main/docs/licences">licences folder</a>.</p><a href="https://github.com/mythosbrain/neotools">GitHub</a></footer>
+<script type="module" src="compare.js"></script>
+</body>
+</html>
