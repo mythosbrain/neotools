@@ -6,6 +6,8 @@ Agent skills and free design assets in one folder on your computer. Paste one sh
 
 You need Python 3.8 or newer. There is nothing else to install.
 
+> **Tested on macOS only so far.** It is written to work on Windows and Linux too, but nobody has tested it there yet. If something breaks, please [open an issue](https://github.com/mythosbrain/neotools/issues).
+
 ## Start
 
 1. Get the files. On GitHub, press **Code**, then **Download ZIP**, and unzip it where you want to keep it. If someone sent you `neotools.zip`, unzip that.
