@@ -1,0 +1,26 @@
+# Only neotools' own files belong in the repo. Everything it downloads stays out,
+# so this ignores the whole folder and lets the project's files back in one by one.
+/*
+!/.gitignore
+!/.gitattributes
+!/.github/
+!/LICENSE
+!/README.md
+!/THIRD-PARTY.md
+!/neotools.py
+!/libraries.json
+!/manifest.csv
+!/index.html
+!/Start neotools.command
+!/Start neotools.bat
+!/dashboard/
+!/neotools-mcp/
+!/docs/
+!/tests/
+
+# Made on each computer by the scan
+/dashboard/data.json
+/dashboard/icon-index.json
+/dashboard/.claude/
+__pycache__/
+.DS_Store

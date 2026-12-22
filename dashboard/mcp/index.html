@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How the neotools MCP works</title>
+<meta name="description" content="How one MCP server gives your AI agent the whole neotools library: the messages, the tools, the safety rules, and how to connect it.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%231d3b8b'/%3E%3Cpath d='M6 9l6-3 6 3v6l-6 3-6-3z' fill='none' stroke='%23f4c542' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="mcp.css">
+<script>document.documentElement.dataset.theme = localStorage.getItem("nt-theme") || "light";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hero" id="top">
+  <nav class="top" aria-label="Site">
+    <a class="brand" href="/dashboard/"><span class="mark" aria-hidden="true"></span>neotools</a>
+    <div class="top-links">
+      <a href="#walkthrough">Walkthrough</a>
+      <a href="#tools">Tools</a>
+      <a href="#safety">Safety</a>
+      <a href="#connect">Connect</a>
+      <a class="back" href="/dashboard/#agent">Open the dashboard</a>
+    </div>
+  </nav>
+
+  <div class="hero-copy">
+    <h1>Your agent asks.<br>Your library answers.</h1>
+    <p class="lede">The neotools MCP is one small program that sits between your AI agent and your neotools folder. The agent sends it a question as a line of JSON; it searches the library on your computer and sends back what it found. Send one yourself and watch the wire.</p>
+  </div>
+
+  <section class="wire" aria-labelledby="wire-title">
+    <h2 id="wire-title" class="sr-only">Try a live call</h2>
+    <div class="nodes">
+      <div class="node" id="n-agent">
+        <span class="node-kicker">Client</span>
+        <strong>Your agent</strong>
+        <span>Claude Code, Cursor, or any MCP client</span>
+      </div>
+      <div class="link" aria-hidden="true"><span class="link-label">stdin / stdout, JSON-RPC</span><i class="packet" id="p1"></i></div>
+      <div class="node node-mcp" id="n-mcp">
+        <span class="node-kicker">Server</span>
+        <strong>neotools MCP</strong>
+        <span id="n-mcp-sub">21 tools, Python standard library only</span>
+      </div>
+      <div class="link" aria-hidden="true"><span class="link-label">reads files</span><i class="packet" id="p2"></i></div>
+      <div class="node" id="n-lib">
+        <span class="node-kicker">On your computer</span>
+        <strong>Your library</strong>
+        <span id="n-lib-sub">Loading the library…</span>
+      </div>
+    </div>
+
+    <div class="ask">
+      <form id="ask-form" class="ask-form">
+        <label for="ask-input" class="sr-only">Search the library</label>
+        <input id="ask-input" type="search" autocomplete="off" placeholder="Search the library, e.g. modal, confetti, grotesk" maxlength="80">
+        <button type="submit" class="send">Send <kbd>↵</kbd></button>
+      </form>
+      <div class="presets" role="group" aria-label="Example calls" id="presets"></div>
+    </div>
+
+    <div class="frames">
+      <figure class="frame">
+        <figcaption><span>Request</span><span class="dir">agent → server</span></figcaption>
+        <pre id="req" tabindex="0" aria-live="off"></pre>
+      </figure>
+      <figure class="frame">
+        <figcaption><span>Response</span><span class="dir" id="res-meta">server → agent</span></figcaption>
+        <div class="res-extra" id="res-extra" hidden></div>
+        <pre id="res" tabindex="0" aria-live="polite"></pre>
+      </figure>
+    </div>
+  </section>
+</header>
+
+<main id="main">
+  <section class="band" id="walkthrough" aria-labelledby="walk-title">
+    <div class="band-head">
+      <h2 id="walk-title">One task, start to finish</h2>
+      <p>A real session, recorded from the server: someone asks their agent for a pricing page, and it ends with a file in their project and a credit for it. Every message below is exactly what went over the wire, shortened where it was long.</p>
+    </div>
+    <div class="walk">
+      <ol class="steps" id="steps" role="tablist" aria-label="Steps of the session"></ol>
+      <div class="step-view" id="step-view" role="tabpanel" tabindex="0"></div>
+    </div>
+  </section>
+
+  <section class="band" id="tools" aria-labelledby="tools-title">
+    <div class="band-head">
+      <h2 id="tools-title">The tools</h2>
+      <p>The agent sees every tool's name, description and inputs, and picks one on its own. Most of them find something or open it. A few make changes, and only when your agent calls them.</p>
+    </div>
+    <div id="tool-groups" class="tool-groups"><p class="muted">Loading the tool list from the server…</p></div>
+  </section>
+
+  <section class="band band-dark" id="safety" aria-labelledby="safety-title">
+    <div class="band-head">
+      <h2 id="safety-title">Where the lines are</h2>
+      <p>An agent can call tools many times a minute, with nobody watching each call. These rules are in the server's code, not in a prompt, so they hold no matter what the agent is told.</p>
+    </div>
+    <ul class="rules" id="rules"></ul>
+  </section>
+
+  <section class="band" id="connect" aria-labelledby="connect-title">
+    <div class="band-head">
+      <h2 id="connect-title">Connect it</h2>
+      <p>Nothing to install: it runs on Python 3.8 or newer. Add it once and every session can use it.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Where to connect" id="connect-tabs"></div>
+    <div class="tab-panel" id="connect-panel" role="tabpanel" tabindex="0"></div>
+    <p class="after">Then ask in plain words, for example: <q>Using neotools, find three animated buttons and put the best one in src/components.</q></p>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>The neotools MCP, version <span id="ver">1.2</span>. Everything on this page comes from the server running on this computer.</p>
+  <p><a href="/dashboard/">Back to the dashboard</a></p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="mcp.js"></script>
+</body>
+</html>

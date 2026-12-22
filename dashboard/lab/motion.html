@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="lab.css">
+<style>.row{display:flex;gap:14px}.b{width:46px;height:46px;border-radius:12px;background:#f4c542;cursor:pointer}</style>
+<div class="center"><div class="row" id="r"></div></div>
+<script src="/effects/motion/dist/motion.js"></script>
+<script>
+const { animate, stagger } = Motion;
+const r = document.getElementById("r"); for (let i = 0; i < 6; i++) r.append(Object.assign(document.createElement("div"), { className: "b" }));
+const go = () => animate(".b", { y: [0, -60, 0], rotate: [0, 90, 0], borderRadius: ["12px", "50%", "12px"] }, { type: "spring", bounce: .5, duration: 1.1, delay: stagger(.08) });
+r.addEventListener("click", go); go(); if (!matchMedia("(prefers-reduced-motion: reduce)").matches) setInterval(go, 2400);
+</script>

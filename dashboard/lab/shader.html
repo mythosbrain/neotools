@@ -1,0 +1,13 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="lab.css">
+<div id="s" style="position:fixed;inset:0"></div>
+<script type="module">
+import { ShaderMount, meshGradientFragmentShader, getShaderColorFromString, ShaderFitOptions } from "/effects/paper-design-shaders/dist/index.js";
+const hero = new URLSearchParams(location.search).get("preset") === "hero";
+const colors = (hero ? ["#142b69", "#1d3b8b", "#3a6fd8", "#9fb8f2", "#f4c542"] : ["#ff6b6b", "#ffd93d", "#6bcB77", "#4d96ff", "#9b5de5"]).map(getShaderColorFromString);
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+new ShaderMount(document.getElementById("s"), meshGradientFragmentShader, {
+  u_colors: colors, u_colorsCount: colors.length, u_distortion: 0.8, u_swirl: hero ? 0.25 : 0.6,
+  u_grainMixer: 0, u_grainOverlay: hero ? 0.08 : 0, u_fit: ShaderFitOptions.cover, u_scale: 1, u_rotation: 0,
+  u_offsetX: 0, u_offsetY: 0, u_originX: 0.5, u_originY: 0.5, u_worldWidth: 0, u_worldHeight: 0,
+}, undefined, reduce ? 0 : (hero ? 0.25 : 0.6));
+</script>

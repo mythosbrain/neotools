@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="lab.css">
+<style>.g{display:grid;grid-template-columns:repeat(13,14px);gap:10px}.d{width:14px;height:14px;border-radius:50%;background:#9fb8f2}</style>
+<div class="center"><div class="g" id="g"></div></div>
+<script src="/effects/animejs/dist/bundles/anime.umd.min.js"></script>
+<script>
+const g = document.getElementById("g"); for (let i = 0; i < 13 * 9; i++) g.append(Object.assign(document.createElement("div"), { className: "d" }));
+const { animate, stagger } = anime;
+const run = (from) => animate(".d", { scale: [{ to: 1.8 }, { to: 1 }], backgroundColor: [{ to: "#f4c542" }, { to: "#9fb8f2" }],
+  delay: stagger(60, { grid: [13, 9], from }), duration: 500, ease: "inOutQuad" });
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) { run("center"); setInterval(() => run(Math.floor(Math.random() * 117)), 2600); }
+g.addEventListener("click", (e) => { const i = [...g.children].indexOf(e.target); if (i >= 0) run(i); });
+</script>

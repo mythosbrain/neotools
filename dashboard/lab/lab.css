@@ -1,0 +1,5 @@
+html,body{margin:0;height:100%;overflow:hidden;font-family:system-ui,sans-serif;background:#0f1d47;color:#eef2ff}
+body.light{background:#f6f7f9;color:#161a22}
+.center{height:100%;display:grid;place-items:center}
+button.go{position:absolute;left:12px;bottom:12px;border:0;border-radius:8px;padding:8px 14px;font:500 13px system-ui;background:#fff;color:#1d3b8b;cursor:pointer}
+button.go:active{transform:scale(.97)}

@@ -1,0 +1,11 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="lab.css">
+<style>p{font:500 22px/1.7 system-ui;max-width:460px;text-align:center;margin:0 20px}</style>
+<div class="center"><p>Rough Notation can <span id="a">underline</span>, <span id="b">box</span>, <span id="c">circle</span>, <span id="d">highlight</span> and <span id="e">strike</span> any text.</p></div>
+<script src="/effects/rough-notation/lib/rough-notation.iife.js"></script>
+<script>
+const { annotate, annotationGroup } = RoughNotation;
+const k = (id, type, color) => annotate(document.getElementById(id), { type, color, strokeWidth: 2, padding: 4 });
+const grp = annotationGroup([k("a", "underline", "#f4c542"), k("b", "box", "#9fb8f2"), k("c", "circle", "#f4c542"), k("d", "highlight", "rgba(244,197,66,.35)"), k("e", "strike-through", "#ff8a8a")]);
+const loop = () => { grp.hide(); setTimeout(() => grp.show(), 300); };
+loop(); if (!matchMedia("(prefers-reduced-motion: reduce)").matches) setInterval(loop, 5000);
+</script>

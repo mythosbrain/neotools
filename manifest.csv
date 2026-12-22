@@ -1,0 +1,259 @@
+id,name,category,status,tier,license,source,version,author,folder,note
+radix-ui,Radix Primitives,components,rehosted,,MIT,https://www.npmjs.com/package/radix-ui,1.9.1,,components/radix-ui,
+base-ui-components-react,Base UI,components,rehosted,,MIT,https://www.npmjs.com/package/@base-ui-components/react,1.0.0-rc.0,MUI Team,components/base-ui-components-react,
+headlessui-react,Headless UI,components,rehosted,,MIT,https://www.npmjs.com/package/@headlessui/react,2.2.10,,components/headlessui-react,
+react-aria-components,React Aria Components,components,rehosted,,Apache-2.0,https://www.npmjs.com/package/react-aria-components,1.23.0,,components/react-aria-components,
+daisyui,daisyUI,components,rehosted,,MIT,https://www.npmjs.com/package/daisyui,5.8.3,Pouya Saadeghi,components/daisyui,
+flowbite,Flowbite (community),components,rehosted,,MIT,https://www.npmjs.com/package/flowbite,5.0.0,Bergside Inc.,components/flowbite,
+preline,Preline UI,components,linked,free,Licensed under MIT and Preline UI Fair Use License,https://www.npmjs.com/package/preline,5.1.0,Preline Labs Ltd.,,"Dual MIT plus “Preline UI Fair Use License”, which limits use in competing products, so it is linked only."
+heroui-react,HeroUI,components,rehosted,,Apache-2.0,https://www.npmjs.com/package/@heroui/react,3.2.9,HeroUI,components/heroui-react,
+mantine-core,Mantine core,components,rehosted,,MIT,https://www.npmjs.com/package/@mantine/core,9.9.1,Vitaly Rtishchev,components/mantine-core,
+assistant-ui-react,assistant-ui,components,rehosted,,MIT,https://www.npmjs.com/package/@assistant-ui/react,0.15.43,AgentbaseAI Inc.,components/assistant-ui-react,
+sonner,Sonner,components,rehosted,,MIT,https://www.npmjs.com/package/sonner,2.0.8,Emil Kowalski,components/sonner,
+cmdk,cmdk,components,rehosted,,MIT,https://www.npmjs.com/package/cmdk,1.1.1,Paco,components/cmdk,
+vaul,Vaul,components,rehosted,,MIT,https://www.npmjs.com/package/vaul,1.1.2,Emil Kowalski,components/vaul,
+tremor-react,Tremor,components,rehosted,,Apache-2.0,https://www.npmjs.com/package/@tremor/react,3.18.7,tremor,components/tremor-react,
+recharts,Recharts,components,rehosted,,MIT,https://www.npmjs.com/package/recharts,3.11.3,recharts group,components/recharts,
+xyflow-react,React Flow,components,rehosted,,MIT,https://www.npmjs.com/package/@xyflow/react,13.1.0,,components/xyflow-react,
+shadcn-ui-components,shadcn/ui components (new-york v4),components,rehosted,,MIT,https://ui.shadcn.com,,,components/shadcn-ui-components,
+prompt-kit,prompt-kit,components,linked,free,not confirmed,https://www.prompt-kit.com,,,,"I could not read its licence file at the source, so it is linked only."
+animate.css,Animate.css,effects,rehosted,,MIT,https://www.npmjs.com/package/animate.css,4.1.1,Animate.css,effects/animate.css,
+hover.css,Hover.css,effects,linked,free,null,https://www.npmjs.com/package/hover.css,2.3.2,Ian Lunn,,"Free only for personal and open-source use; commercial use needs a paid licence, so I did not re-host it."
+magic.css,magic.css,effects,rehosted,,MIT,https://www.npmjs.com/package/magic.css,1.4.8,Christian Pucci,effects/magic.css,
+loaders.css,Loaders.css,effects,linked,free,MIT,https://www.npmjs.com/package/loaders.css,0.1.2,Connor Atherton,,npm says MIT but the package ships no licence text and I could not read one at the source.
+spinkit,SpinKit,effects,rehosted,,MIT,https://www.npmjs.com/package/spinkit,2.0.1,Tobias Ahlin Bjerrome,effects/spinkit,
+canvas-confetti,canvas-confetti,effects,rehosted,,ISC,https://www.npmjs.com/package/canvas-confetti,1.9.4,Kiril Vatev,effects/canvas-confetti,
+tsparticles-slim,tsParticles (slim),effects,rehosted,,MIT,https://www.npmjs.com/package/@tsparticles/slim,4.6.0,Matteo Bruni,effects/tsparticles-slim,
+motion,Motion,effects,rehosted,,MIT,https://www.npmjs.com/package/motion,15.0.3,Matt Perry,effects/motion,
+animejs,Anime.js,effects,rehosted,,MIT,https://www.npmjs.com/package/animejs,5.1.0,Julian Garnier,effects/animejs,
+formkit-auto-animate,AutoAnimate,effects,rehosted,,MIT,https://www.npmjs.com/package/@formkit/auto-animate,0.11.0,Justin Schroeder,effects/formkit-auto-animate,
+lenis,Lenis,effects,rehosted,,MIT,https://www.npmjs.com/package/lenis,1.3.32,darkroom.engineering,effects/lenis,
+aos,AOS,effects,rehosted,,MIT,https://www.npmjs.com/package/aos,2.3.4,Michał Sajnóg,effects/aos,
+typed.js,Typed.js,effects,linked,free,GPL-3.0,https://www.npmjs.com/package/typed.js,3.0.0,Matt Boldt,,"Now GPL-3.0 with a paid commercial licence, outside the permissive licences kept here."
+vanta,Vanta.js,effects,rehosted,,MIT,https://www.npmjs.com/package/vanta,0.5.24,Teng Bao,effects/vanta,
+three,three.js,effects,rehosted,,MIT,https://www.npmjs.com/package/three,0.187.0,mrdoob,effects/three,
+ogl,OGL,effects,linked,free,Unlicense,https://www.npmjs.com/package/ogl,1.0.11,Nathan Gordon,,npm says Unlicense but the package ships no licence text and I could not read one at the source.
+lottie-web,lottie-web,effects,rehosted,,MIT,https://www.npmjs.com/package/lottie-web,5.13.0,,effects/lottie-web,
+lottiefiles-dotlottie-web,dotLottie web player,effects,rehosted,,MIT,https://www.npmjs.com/package/@lottiefiles/dotlottie-web,0.84.0,LottieFiles,effects/lottiefiles-dotlottie-web,
+rough-notation,Rough Notation,effects,rehosted,,MIT,https://www.npmjs.com/package/rough-notation,0.5.1,Preet Shihn,effects/rough-notation,
+paper-design-shaders,Paper Shaders,effects,rehosted,,Apache-2.0,https://www.npmjs.com/package/@paper-design/shaders,0.0.84,,effects/paper-design-shaders,
+split-type,SplitType,effects,linked,free,ISC,https://www.npmjs.com/package/split-type,0.3.4,Luke Peavey,,npm says ISC but the package ships no licence text and I could not read one at the source.
+fastmotion-sfx,"SFX Kit (Wyzowl, via fastmotion)",sounds,rehosted,,"CC0-1.0 (sounds), MIT (code)",https://www.npmjs.com/package/@fastmotion/sfx,0.7.0,tahabisgin,sounds/fastmotion-sfx,
+plinkfx,plinkfx,sounds,rehosted,,"CC0-1.0 (sounds), MIT (code)",https://www.npmjs.com/package/plinkfx,0.3.0,Maxi,sounds/plinkfx,
+peal-sounds-peal,Peal,sounds,linked,free,MIT,https://www.npmjs.com/package/@peal-sounds/peal,0.3.6,arach,,"MIT licensed, but the WAV files in the published package do not open as audio, so nothing useful could be re-hosted."
+uisfx,uisfx,sounds,rehosted,,"CC0-1.0 (sounds), MIT (code)",https://www.npmjs.com/package/uisfx,0.4.0,Yuki Capital,sounds/uisfx,
+snd-lib,SND,sounds,linked,free,MIT,https://www.npmjs.com/package/snd-lib,1.2.4,DENTSU INC.,,"Code is MIT, but the sound designers keep copyright in the audio files, so the sounds are not re-hosted."
+zzfx,ZzFX,sounds,rehosted,,MIT,https://www.npmjs.com/package/zzfx,1.4.0,Frank Force,sounds/zzfx,
+use-sound,use-sound,sounds,rehosted,,MIT,https://www.npmjs.com/package/use-sound,5.0.0,Josh Comeau,sounds/use-sound,
+howler,howler.js,sounds,rehosted,,MIT,https://www.npmjs.com/package/howler,2.2.4,James Simpson,sounds/howler,
+tone,Tone.js,sounds,rehosted,,MIT,https://www.npmjs.com/package/tone,15.1.22,Yotam Mann,sounds/tone,
+lucide-static,Lucide,icons,rehosted,,ISC (with MIT parts from Feather),https://www.npmjs.com/package/lucide-static,1.94.0,,icons/lucide-static,
+heroicons,Heroicons,icons,rehosted,,MIT,https://www.npmjs.com/package/heroicons,2.2.0,,icons/heroicons,
+tabler-icons,Tabler Icons,icons,rehosted,,MIT,https://www.npmjs.com/package/@tabler/icons,3.60.0,codecalm,icons/tabler-icons,
+phosphor-icons-core,Phosphor Icons,icons,rehosted,,MIT,https://www.npmjs.com/package/@phosphor-icons/core,2.1.1,Tobias Fried,icons/phosphor-icons-core,
+feather-icons,Feather,icons,rehosted,,MIT,https://www.npmjs.com/package/feather-icons,4.29.2,Cole Bemis,icons/feather-icons,
+bootstrap-icons,Bootstrap Icons,icons,rehosted,,MIT,https://www.npmjs.com/package/bootstrap-icons,1.13.2,mdo,icons/bootstrap-icons,
+iconoir,Iconoir,icons,rehosted,,MIT,https://www.npmjs.com/package/iconoir,7.12.2,,icons/iconoir,
+material-symbols-svg-400,Material Symbols (weight 400),icons,rehosted,,Apache-2.0,https://www.npmjs.com/package/@material-symbols/svg-400,0.51.0,,icons/material-symbols-svg-400,
+mdi-svg,Material Design Icons (community),icons,rehosted,,"Apache-2.0 (icons), MIT (code)",https://www.npmjs.com/package/@mdi/svg,7.4.47,Austin Andrews,icons/mdi-svg,
+simple-icons,Simple Icons,icons,rehosted,,CC0-1.0,https://www.npmjs.com/package/simple-icons,16.41.0,Simple Icons Collaborators,icons/simple-icons,
+fortawesome-fontawesome-free,Font Awesome Free,icons,rehosted,,"CC-BY-4.0 (icons), OFL-1.1 (fonts), MIT (code)",https://www.npmjs.com/package/@fortawesome/fontawesome-free,7.3.1,The Font Awesome Team,icons/fortawesome-fontawesome-free,
+primer-octicons,Octicons,icons,rehosted,,MIT,https://www.npmjs.com/package/@primer/octicons,19.44.0,GitHub Inc.,icons/primer-octicons,
+css.gg,css.gg,icons,linked,free,SEE LICENSE,https://www.npmjs.com/package/css.gg,2.1.4,Astrit,,"Current licence forbids copying its functionality and making derivatives, so it is linked only."
+ionicons,Ionicons,icons,rehosted,,MIT,https://www.npmjs.com/package/ionicons,8.1.1,Ben Sperry,icons/ionicons,
+hugeicons-core-free-icons,Hugeicons (free),icons,rehosted,,MIT,https://www.npmjs.com/package/@hugeicons/core-free-icons,4.5.0,Hugeicons,icons/hugeicons-core-free-icons,
+eva-icons,Eva Icons,icons,rehosted,,MIT,https://www.npmjs.com/package/eva-icons,1.1.3,akveo,icons/eva-icons,
+openmoji,OpenMoji,icons,rehosted,,CC-BY-SA-4.0,https://www.npmjs.com/package/openmoji,17.0.0,,icons/openmoji,
+twemoji-svg,Twemoji,icons,rehosted,,MIT,https://www.npmjs.com/package/@twemoji/svg,15.0.0,Samuel Kopp,icons/twemoji-svg,
+fontsource-inter,Inter,fonts,rehosted,,"OFL-1.1 (fonts), MIT (package)",https://www.npmjs.com/package/@fontsource/inter,5.3.2,Google Inc.,fonts/fontsource-inter,
+geist,Geist (Sans and Mono),fonts,rehosted,,"OFL-1.1 (fonts), MIT (package)",https://www.npmjs.com/package/geist,1.10.0,,fonts/geist,
+fontsource-jetbrains-mono,JetBrains Mono,fonts,rehosted,,"OFL-1.1 (fonts), MIT (package)",https://www.npmjs.com/package/@fontsource/jetbrains-mono,5.3.1,Google Inc.,fonts/fontsource-jetbrains-mono,
+fontsource-ibm-plex-sans,IBM Plex Sans,fonts,rehosted,,"OFL-1.1 (fonts), MIT (package)",https://www.npmjs.com/package/@fontsource/ibm-plex-sans,5.3.1,Google Inc.,fonts/fontsource-ibm-plex-sans,
+fontsource-ibm-plex-mono,IBM Plex Mono,fonts,rehosted,,"OFL-1.1 (fonts), MIT (package)",https://www.npmjs.com/package/@fontsource/ibm-plex-mono,5.3.2,Google Inc.,fonts/fontsource-ibm-plex-mono,
+fontsource-fira-code,Fira Code,fonts,rehosted,,"OFL-1.1 (fonts), MIT (package)",https://www.npmjs.com/package/@fontsource/fira-code,5.3.1,Google Inc.,fonts/fontsource-fira-code,
+fontsource-space-grotesk,Space Grotesk,fonts,rehosted,,"OFL-1.1 (fonts), MIT (package)",https://www.npmjs.com/package/@fontsource/space-grotesk,5.3.1,Google Inc.,fonts/fontsource-space-grotesk,
+fontsource-manrope,Manrope,fonts,rehosted,,"OFL-1.1 (fonts), MIT (package)",https://www.npmjs.com/package/@fontsource/manrope,5.3.2,Google Inc.,fonts/fontsource-manrope,
+fontsource-dm-sans,DM Sans,fonts,rehosted,,"OFL-1.1 (fonts), MIT (package)",https://www.npmjs.com/package/@fontsource/dm-sans,5.3.1,Google Inc.,fonts/fontsource-dm-sans,
+fontsource-outfit,Outfit,fonts,rehosted,,"OFL-1.1 (fonts), MIT (package)",https://www.npmjs.com/package/@fontsource/outfit,5.3.1,Google Inc.,fonts/fontsource-outfit,
+fontsource-plus-jakarta-sans,Plus Jakarta Sans,fonts,rehosted,,"OFL-1.1 (fonts), MIT (package)",https://www.npmjs.com/package/@fontsource/plus-jakarta-sans,5.3.1,Google Inc.,fonts/fontsource-plus-jakarta-sans,
+fontsource-atkinson-hyperlegible,Atkinson Hyperlegible,fonts,rehosted,,"OFL-1.1 (fonts), MIT (package)",https://www.npmjs.com/package/@fontsource/atkinson-hyperlegible,5.3.1,Google Inc.,fonts/fontsource-atkinson-hyperlegible,
+fontsource-source-sans-3,Source Sans 3,fonts,rehosted,,"OFL-1.1 (fonts), MIT (package)",https://www.npmjs.com/package/@fontsource/source-sans-3,5.3.2,Google Inc.,fonts/fontsource-source-sans-3,
+fontsource-instrument-serif,Instrument Serif,fonts,rehosted,,"OFL-1.1 (fonts), MIT (package)",https://www.npmjs.com/package/@fontsource/instrument-serif,5.3.1,Google Inc.,fonts/fontsource-instrument-serif,
+fontsource-playfair-display,Playfair Display,fonts,rehosted,,"OFL-1.1 (fonts), MIT (package)",https://www.npmjs.com/package/@fontsource/playfair-display,5.3.1,Google Inc.,fonts/fontsource-playfair-display,
+fontsource-space-mono,Space Mono,fonts,rehosted,,"OFL-1.1 (fonts), MIT (package)",https://www.npmjs.com/package/@fontsource/space-mono,5.3.1,Google Inc.,fonts/fontsource-space-mono,
+fontsource-noto-sans-arabic,Noto Sans Arabic,fonts,rehosted,,"OFL-1.1 (fonts), MIT (package)",https://www.npmjs.com/package/@fontsource/noto-sans-arabic,5.3.1,Google Inc.,fonts/fontsource-noto-sans-arabic,
+fontsource-cairo,Cairo,fonts,rehosted,,"OFL-1.1 (fonts), MIT (package)",https://www.npmjs.com/package/@fontsource/cairo,5.3.1,Google Inc.,fonts/fontsource-cairo,
+fontsource-ibm-plex-sans-arabic,IBM Plex Sans Arabic,fonts,rehosted,,"OFL-1.1 (fonts), MIT (package)",https://www.npmjs.com/package/@fontsource/ibm-plex-sans-arabic,5.3.1,Google Inc.,fonts/fontsource-ibm-plex-sans-arabic,
+anthropic-skill-frontend-design,Anthropic skill: frontend-design,skills,rehosted,,Apache-2.0,https://github.com/anthropics/skills/tree/main/skills/frontend-design,,,skills/anthropic-skill-frontend-design,
+anthropic-skill-canvas-design,Anthropic skill: canvas-design,skills,rehosted,,Apache-2.0,https://github.com/anthropics/skills/tree/main/skills/canvas-design,,,skills/anthropic-skill-canvas-design,
+anthropic-skill-algorithmic-art,Anthropic skill: algorithmic-art,skills,rehosted,,Apache-2.0,https://github.com/anthropics/skills/tree/main/skills/algorithmic-art,,,skills/anthropic-skill-algorithmic-art,
+anthropic-skill-theme-factory,Anthropic skill: theme-factory,skills,rehosted,,Apache-2.0,https://github.com/anthropics/skills/tree/main/skills/theme-factory,,,skills/anthropic-skill-theme-factory,
+anthropic-skill-web-artifacts-builder,Anthropic skill: web-artifacts-builder,skills,rehosted,,Apache-2.0,https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder,,,skills/anthropic-skill-web-artifacts-builder,
+anthropic-skill-mcp-builder,Anthropic skill: mcp-builder,skills,rehosted,,Apache-2.0,https://github.com/anthropics/skills/tree/main/skills/mcp-builder,,,skills/anthropic-skill-mcp-builder,
+anthropic-skill-skill-creator,Anthropic skill: skill-creator,skills,rehosted,,Apache-2.0,https://github.com/anthropics/skills/tree/main/skills/skill-creator,,,skills/anthropic-skill-skill-creator,
+anthropic-skill-webapp-testing,Anthropic skill: webapp-testing,skills,rehosted,,Apache-2.0,https://github.com/anthropics/skills/tree/main/skills/webapp-testing,,,skills/anthropic-skill-webapp-testing,
+anthropic-skill-slack-gif-creator,Anthropic skill: slack-gif-creator,skills,rehosted,,Apache-2.0,https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator,,,skills/anthropic-skill-slack-gif-creator,
+superpowers-brainstorming,Superpowers skill: brainstorming,skills,rehosted,,MIT,https://github.com/obra/superpowers/tree/main/skills/brainstorming,,,skills/superpowers-brainstorming,
+superpowers-writing-plans,Superpowers skill: writing-plans,skills,rehosted,,MIT,https://github.com/obra/superpowers/tree/main/skills/writing-plans,,,skills/superpowers-writing-plans,
+superpowers-executing-plans,Superpowers skill: executing-plans,skills,rehosted,,MIT,https://github.com/obra/superpowers/tree/main/skills/executing-plans,,,skills/superpowers-executing-plans,
+superpowers-test-driven-development,Superpowers skill: test-driven-development,skills,rehosted,,MIT,https://github.com/obra/superpowers/tree/main/skills/test-driven-development,,,skills/superpowers-test-driven-development,
+superpowers-systematic-debugging,Superpowers skill: systematic-debugging,skills,rehosted,,MIT,https://github.com/obra/superpowers/tree/main/skills/systematic-debugging,,,skills/superpowers-systematic-debugging,
+superpowers-verification-before-completion,Superpowers skill: verification-before-completion,skills,rehosted,,MIT,https://github.com/obra/superpowers/tree/main/skills/verification-before-completion,,,skills/superpowers-verification-before-completion,
+superpowers-requesting-code-review,Superpowers skill: requesting-code-review,skills,rehosted,,MIT,https://github.com/obra/superpowers/tree/main/skills/requesting-code-review,,,skills/superpowers-requesting-code-review,
+superpowers-using-git-worktrees,Superpowers skill: using-git-worktrees,skills,rehosted,,MIT,https://github.com/obra/superpowers/tree/main/skills/using-git-worktrees,,,skills/superpowers-using-git-worktrees,
+superpowers-subagent-driven-development,Superpowers skill: subagent-driven-development,skills,rehosted,,MIT,https://github.com/obra/superpowers/tree/main/skills/subagent-driven-development,,,skills/superpowers-subagent-driven-development,
+superpowers-dispatching-parallel-agents,Superpowers skill: dispatching-parallel-agents,skills,rehosted,,MIT,https://github.com/obra/superpowers/tree/main/skills/dispatching-parallel-agents,,,skills/superpowers-dispatching-parallel-agents,
+superpowers-writing-skills,Superpowers skill: writing-skills,skills,rehosted,,MIT,https://github.com/obra/superpowers/tree/main/skills/writing-skills,,,skills/superpowers-writing-skills,
+awesome-chatgpt-prompts,Awesome ChatGPT Prompts (prompts.csv),skills,rehosted,,CC0-1.0,https://github.com/f/awesome-chatgpt-prompts,,,skills/awesome-chatgpt-prompts,
+agents-md,AGENTS.md format,skills,rehosted,,MIT,https://agents.md,,,skills/agents-md,
+design-md-spec,DESIGN.md spec (Google Labs),skills,rehosted,,Apache-2.0,https://github.com/google-labs-code/design.md,,,skills/design-md-spec,
+modelcontextprotocol-sdk,MCP TypeScript SDK,mcp,rehosted,,MIT,https://www.npmjs.com/package/@modelcontextprotocol/sdk,1.32.3,"Anthropic, PBC",mcp/modelcontextprotocol-sdk,
+modelcontextprotocol-server-filesystem,MCP Filesystem server,mcp,rehosted,,"Apache-2.0 / MIT (transition), docs CC-BY-4.0",https://www.npmjs.com/package/@modelcontextprotocol/server-filesystem,2.5.0,"Model Context Protocol a Series of LF Projects, LLC.",mcp/modelcontextprotocol-server-filesystem,
+modelcontextprotocol-server-memory,MCP Memory server,mcp,rehosted,,"Apache-2.0 / MIT (transition), docs CC-BY-4.0",https://www.npmjs.com/package/@modelcontextprotocol/server-memory,2.2.4,"Model Context Protocol a Series of LF Projects, LLC.",mcp/modelcontextprotocol-server-memory,
+modelcontextprotocol-server-sequential-thinking,MCP Sequential Thinking,mcp,rehosted,,"Apache-2.0 / MIT (transition), docs CC-BY-4.0",https://www.npmjs.com/package/@modelcontextprotocol/server-sequential-thinking,2.2.2,"Model Context Protocol a Series of LF Projects, LLC.",mcp/modelcontextprotocol-server-sequential-thinking,
+modelcontextprotocol-server-everything,MCP Everything (test server),mcp,rehosted,,"Apache-2.0 / MIT (transition), docs CC-BY-4.0",https://www.npmjs.com/package/@modelcontextprotocol/server-everything,2.5.0,"Model Context Protocol a Series of LF Projects, LLC.",mcp/modelcontextprotocol-server-everything,
+playwright-mcp,Playwright MCP,mcp,rehosted,,Apache-2.0,https://www.npmjs.com/package/@playwright/mcp,0.0.88,Microsoft Corporation,mcp/playwright-mcp,
+chrome-devtools-mcp,Chrome DevTools MCP,mcp,rehosted,,BSD-3-Clause,https://www.npmjs.com/package/chrome-devtools-mcp,1.17.0,Google LLC,mcp/chrome-devtools-mcp,
+upstash-context7-mcp,Context7 MCP,mcp,rehosted,,MIT,https://www.npmjs.com/package/@upstash/context7-mcp,4.9.15,abdush,mcp/upstash-context7-mcp,
+shadcn,shadcn CLI (includes MCP),mcp,rehosted,,MIT,https://www.npmjs.com/package/shadcn,4.24.1,shadcn,mcp/shadcn,
+magicuidesign-mcp,Magic UI MCP,mcp,rehosted,,MIT,https://www.npmjs.com/package/@magicuidesign/mcp,2.1.2,Beau Hayes-Pollard,mcp/magicuidesign-mcp,
+figma-developer-mcp,Framelink Figma MCP,mcp,rehosted,,MIT,https://www.npmjs.com/package/figma-developer-mcp,0.13.3,,mcp/figma-developer-mcp,
+notionhq-notion-mcp-server,Notion MCP server,mcp,rehosted,,MIT,https://www.npmjs.com/package/@notionhq/notion-mcp-server,2.7.0,@notionhq,mcp/notionhq-notion-mcp-server,
+firecrawl-mcp,Firecrawl MCP,mcp,rehosted,,MIT,https://www.npmjs.com/package/firecrawl-mcp,3.46.0,firecrawl,mcp/firecrawl-mcp,
+21st-dev-magic,21st.dev Magic MCP,mcp,rehosted,,ISC,https://www.npmjs.com/package/@21st-dev/magic,0.2.3,serafim@21st.dev,mcp/21st-dev-magic,
+radix-ui-colors,Radix Colors,design-tokens,rehosted,,MIT,https://www.npmjs.com/package/@radix-ui/colors,3.0.0,,design-tokens/radix-ui-colors,
+open-color,Open Color,design-tokens,rehosted,,MIT,https://www.npmjs.com/package/open-color,1.9.1,Jeong Heeyeun,design-tokens/open-color,
+modern-normalize,modern-normalize,design-tokens,rehosted,,MIT,https://www.npmjs.com/package/modern-normalize,3.0.1,Sindre Sorhus,design-tokens/modern-normalize,
+x-magic-ui,Magic UI,components,linked,free,see source,https://magicui.design,,,,
+x-aceternity-ui,Aceternity UI,components,linked,free,see source,https://ui.aceternity.com,,,,
+x-react-bits,React Bits,effects,linked,free,see source,https://reactbits.dev,,,,
+x-ai-elements--vercel,AI Elements (Vercel),components,linked,free,see source,https://elements.ai-sdk.dev,,,,
+x-motion-primitives,Motion Primitives,effects,linked,free,see source,https://motion-primitives.com,,,,
+x-animate-ui,Animate UI,effects,linked,free,see source,https://animate-ui.com,,,,
+x-origin-ui,Origin UI,components,linked,free,see source,https://originui.com,,,,
+x-cult-ui,Cult UI,components,linked,free,see source,https://www.cult-ui.com,,,,
+x-kibo-ui,Kibo UI,components,linked,free,see source,https://www.kibo-ui.com,,,,
+x-uiverse,Uiverse,components,linked,free,see source,https://uiverse.io,,,,
+x-21st-dev,21st.dev,components,linked,free,see source,https://21st.dev,,,,
+x-gsap,GSAP,effects,linked,free,see source,https://gsap.com,,,,
+x-lottiefiles-free-animations,LottieFiles free animations,effects,linked,free,see source,https://lottiefiles.com/free-animations,,,,
+x-kenney-audio-and-ui-packs,Kenney audio and UI packs,sounds,linked,free,see source,https://kenney.nl/assets,,,,
+x-freesound,Freesound,sounds,linked,free,see source,https://freesound.org,,,,
+x-opengameart,OpenGameArt,sounds,linked,free,see source,https://opengameart.org,,,,
+x-pixabay-sound-effects,Pixabay sound effects,sounds,linked,free,see source,https://pixabay.com/sound-effects/,,,,
+x-mixkit-sound-effects,Mixkit sound effects,sounds,linked,free,see source,https://mixkit.co/free-sound-effects/,,,,
+x-google-fonts,Google Fonts,fonts,linked,free,see source,https://fonts.google.com,,,,
+x-remix-icon,Remix Icon,icons,linked,free,see source,https://remixicon.com,,,,
+x-undraw,unDraw,illustrations,linked,free,see source,https://undraw.co,,,,
+x-storyset,Storyset,illustrations,linked,free,see source,https://storyset.com,,,,
+x-poly-haven,Poly Haven,illustrations,linked,free,see source,https://polyhaven.com,,,,
+x-impeccable,Impeccable,skills,linked,free,see source,https://github.com/pbakaus/impeccable,,,,
+x-emil-kowalski-skills,Emil Kowalski skills,skills,linked,free,see source,https://github.com/emilkowalski/skills,,,,
+x-vercel-agent-skills,Vercel agent skills,skills,linked,free,see source,https://github.com/vercel-labs/agent-skills,,,,
+x-awesome-cursorrules,awesome-cursorrules,skills,linked,free,see source,https://github.com/PatrickJS/awesome-cursorrules,,,,
+x-awesome-design-md,awesome-design-md,skills,linked,free,see source,https://github.com/VoltAgent/awesome-design-md,,,,
+x-mcp-server-registry,MCP server registry,mcp,linked,free,see source,https://registry.modelcontextprotocol.io,,,,
+x-tailwind-plus,Tailwind Plus,components,linked,paid,paid,https://tailwindcss.com/plus,,,,
+x-magic-ui-pro,Magic UI Pro,components,linked,paid,paid,https://pro.magicui.design,,,,
+x-aceternity-ui-pro,Aceternity UI Pro,components,linked,paid,paid,https://pro.aceternity.com,,,,
+x-orb-ui-pro,Orb UI Pro,components,linked,paid,paid,https://orbui.dev,,,,
+x-shadcnblocks,Shadcnblocks,components,linked,paid,paid,https://www.shadcnblocks.com,,,,
+x-untitled-ui-react-pro,Untitled UI React Pro,components,linked,paid,paid,https://www.untitledui.com/react,,,,
+x-flowbite-pro,Flowbite Pro,components,linked,paid,paid,https://flowbite.com/pro/,,,,
+x-mui-x,MUI X,components,linked,paid,paid,https://mui.com/x/,,,,
+x-skiper-ui-pro,Skiper UI Pro,effects,linked,paid,paid,https://skiper-ui.com,,,,
+x-motion,Motion+,effects,linked,paid,paid,https://motion.dev/plus,,,,
+x-lottiefiles-premium,LottieFiles premium,effects,linked,paid,paid,https://lottiefiles.com/pricing,,,,
+x-envato-elements,Envato Elements,sounds,linked,paid,paid,https://elements.envato.com,,,,
+x-epidemic-sound,Epidemic Sound,sounds,linked,paid,paid,https://www.epidemicsound.com,,,,
+x-artlist,Artlist,sounds,linked,paid,paid,https://artlist.io,,,,
+x-font-awesome-pro,Font Awesome Pro,icons,linked,paid,paid,https://fontawesome.com/plans,,,,
+x-streamline,Streamline,icons,linked,paid,paid,https://www.streamlinehq.com,,,,
+x-hugeicons-pro,Hugeicons Pro,icons,linked,paid,paid,https://hugeicons.com/pricing,,,,
+x-iconscout,Iconscout,icons,linked,paid,paid,https://iconscout.com,,,,
+x-mobbin,Mobbin,skills,linked,paid,paid,https://mobbin.com,,,,
+x-refero,Refero,skills,linked,paid,paid,https://refero.design,,,,
+react-three-fiber,React Three Fiber,effects,rehosted,,MIT,https://github.com/pmndrs/react-three-fiber,,,effects/react-three-fiber,batch 2
+drei,drei,effects,rehosted,,MIT,https://github.com/pmndrs/drei,,,effects/drei,batch 2
+react-postprocessing,@react-three/postprocessing,effects,rehosted,,MIT,https://github.com/pmndrs/react-postprocessing,,,effects/react-postprocessing,batch 2
+postprocessing,postprocessing,effects,rehosted,,Zlib (package.json),https://github.com/pmndrs/postprocessing,,,effects/postprocessing,batch 2
+shadergradient,ShaderGradient,effects,rehosted,,MIT (in its package.json files),https://github.com/ruucm/shadergradient,,,effects/shadergradient,batch 2
+theatre,Theatre.js,effects,rehosted,,Apache-2.0 + AGPL-3.0,https://github.com/theatre-js/theatre,,,effects/theatre,batch 2
+mouse-follower,Cuberto Mouse Follower,effects,rehosted,,MIT,https://github.com/Cuberto/mouse-follower,,,effects/mouse-follower,batch 2
+gsap,GSAP (all plugins),effects,rehosted,,Standard 'no charge' license: https://gsap.com/standard-license. (package.json),https://registry.npmjs.org/gsap/-/gsap-3.15.1.tgz,,,effects/gsap,batch 2
+react-bits,React Bits,effects,rehosted,,MIT + Commons Clause,https://github.com/DavidHDev/react-bits,,,effects/react-bits,batch 2
+animate-ui,Animate UI,effects,rehosted,,MIT + Commons Clause,https://github.com/imskyleen/animate-ui,,,effects/animate-ui,batch 2
+motion-primitives,Motion Primitives,effects,rehosted,,MIT,https://github.com/ibelick/motion-primitives,,,effects/motion-primitives,batch 2
+magicui,Magic UI,components,rehosted,,MIT,https://github.com/magicuidesign/magicui,,,components/magicui,batch 2
+coss-ui,coss ui (formerly Origin UI),components,rehosted,,MIT,https://github.com/cosscom/ui,,,components/coss-ui,batch 2
+kibo-ui,Kibo UI,components,rehosted,,MIT,https://github.com/shadcnblocks/kibo,,,components/kibo-ui,batch 2
+cult-ui,Cult UI,components,rehosted,,MIT,https://github.com/nolly-studio/cult-ui,,,components/cult-ui,batch 2
+ai-elements,Vercel AI Elements,components,rehosted,,Apache-2.0,https://github.com/vercel/ai-elements,,,components/ai-elements,batch 2
+diceui,Dice UI,components,rehosted,,MIT,https://github.com/sadmann7/diceui,,,components/diceui,batch 2
+hyperui,HyperUI,components,rehosted,,MIT,https://github.com/markmead/hyperui,,,components/hyperui,batch 2
+kokonutui,Kokonut UI,components,rehosted,,MIT,https://github.com/kokonut-labs/kokonutui,,,components/kokonutui,batch 2
+eldoraui,Eldora UI,components,rehosted,,MIT,https://github.com/karthikmudunuri/eldoraui,,,components/eldoraui,batch 2
+reui,ReUI,components,rehosted,,MIT,https://github.com/keenthemes/reui,,,components/reui,batch 2
+elevenlabs-ui,ElevenLabs UI,components,rehosted,,MIT,https://github.com/elevenlabs/ui,,,components/elevenlabs-ui,batch 2
+copilotkit-react-ui,CopilotKit React UI,components,rehosted,,MIT,https://registry.npmjs.org/@copilotkit/react-ui/-/react-ui-1.93.0.tgz,,,components/copilotkit-react-ui,batch 2
+copilotkit-react-core,CopilotKit React Core,components,rehosted,,MIT,https://registry.npmjs.org/@copilotkit/react-core/-/react-core-1.93.0.tgz,,,components/copilotkit-react-core,batch 2
+ant-design-x,Ant Design X,components,rehosted,,MIT,https://github.com/ant-design/x,,,components/ant-design-x,batch 2
+hextaui,HextaUI,components,rehosted,,MIT,https://github.com/preetsuthar17/HextaUI,,,components/hextaui,batch 2
+mynaui,MynaUI,components,rehosted,,MIT (package.json),https://github.com/praveenjuge/mynaui,,,components/mynaui,batch 2
+ui-layouts,UI Layouts,components,rehosted,,MIT,https://github.com/ui-layouts/uilayouts,,,components/ui-layouts,batch 2
+openai-chatkit-js,OpenAI ChatKit,components,rehosted,,Apache-2.0,https://github.com/openai/chatkit-js,,,components/openai-chatkit-js,batch 2
+promptline-ui,Promptline UI,components,rehosted,,MIT,https://github.com/uisuleman/promptline-ui,,,components/promptline-ui,batch 2
+beui,beUI,components,rehosted,,MIT,https://github.com/starc007/ui-components,,,components/beui,batch 2
+boardui,BoardUI,components,rehosted,,MIT,https://github.com/BoardUI/boardui,,,components/boardui,batch 2
+control-ui,Control UI,components,rehosted,,MIT,https://github.com/damien-schneider/control-ui,,,components/control-ui,batch 2
+detent-ui,Detent UI,components,rehosted,,MIT,https://github.com/ds-spec/detent-ui,,,components/detent-ui,batch 2
+affectui,affectUI,components,rehosted,,MIT,https://github.com/flohoeller/affectui,,,components/affectui,batch 2
+watermelon-ui,Watermelon UI,components,rehosted,,MIT,https://github.com/WatermelonCorp/watermelon-platform,,,components/watermelon-ui,batch 2
+tailark-blocks,Tailark (free blocks),components,rehosted,,MIT,https://github.com/tailark/blocks,,,components/tailark-blocks,batch 2
+tweakcn,tweakcn,components,rehosted,,Apache-2.0,https://github.com/jnsahaj/tweakcn,,,components/tweakcn,batch 2
+shadcn-ui-full,"shadcn/ui full repo (all blocks, charts, skill)",components,rehosted,,MIT,https://github.com/shadcn-ui/ui,,,components/shadcn-ui-full,batch 2
+uiverse-galaxy,"Uiverse Galaxy (3,000+ UI elements)",components,rehosted,,MIT,https://github.com/uiverse-io/galaxy,,,components/uiverse-galaxy,batch 2
+web-kits-audio,@web-kits/audio,sounds,rehosted,,MIT,https://github.com/raphaelsalaja/web-kits,,,sounds/web-kits-audio,batch 2
+cuelume,Cuelume,sounds,rehosted,,MIT,https://github.com/danielwh2/cuelume,,,sounds/cuelume,batch 2
+soundkit,SoundKit UI,sounds,rehosted,,MIT + CC0-1.0,https://github.com/soundza/soundkit,,,sounds/soundkit,batch 2
+sensory-ui,sensory-ui,sounds,rehosted,,MIT,https://github.com/shadcn-labs/sensory-ui,,,sounds/sensory-ui,batch 2
+audiocn,audiocn,sounds,rehosted,,MIT,https://github.com/audiocn/ui,,,sounds/audiocn,batch 2
+soundcn,soundcn,sounds,rehosted,,MIT,https://github.com/kapishdima/soundcn,,,sounds/soundcn,batch 2
+websfx,websfx,sounds,rehosted,,MIT,https://github.com/remarkablemark/websfx,,,sounds/websfx,batch 2
+wavesurfer,wavesurfer.js,sounds,rehosted,,BSD-3-Clause,https://github.com/katspaugh/wavesurfer.js,,,sounds/wavesurfer,batch 2
+iconify-json,Iconify: all icon sets (200k+ icons),icons,rehosted,,MIT (package.json),https://registry.npmjs.org/@iconify/json/-/json-2.2.572.tgz,,,icons/iconify-json,batch 2
+fluentui-emoji,Fluent UI Emoji,icons,rehosted,,MIT,https://github.com/microsoft/fluentui-emoji,,,icons/fluentui-emoji,batch 2
+svgl,SVGL (brand logos),icons,rehosted,,MIT,https://github.com/pheralb/svgl,,,icons/svgl,batch 2
+dicebear,DiceBear,illustrations,rehosted,,MIT,https://github.com/dicebear/dicebear,,,illustrations/dicebear,batch 2
+boring-avatars,Boring Avatars,illustrations,rehosted,,MIT,https://github.com/boringdesigners/boring-avatars,,,illustrations/boring-avatars,batch 2
+inter-source,Inter (source),fonts,rehosted,,MIT + OFL-1.1,https://github.com/rsms/inter,,,fonts/inter-source,batch 2
+geist-font-source,Geist (source),fonts,rehosted,,MIT + OFL-1.1,https://github.com/vercel/geist-font,,,fonts/geist-font-source,batch 2
+google-fonts,Google Fonts (entire collection),fonts,rehosted,,"OFL-1.1 / Apache-2.0 / UFL, per family (licence file in each family folder)",https://github.com/google/fonts,,,fonts/google-fonts,batch 2
+tailwindcss,Tailwind CSS (colour palette),design-tokens,rehosted,,MIT,https://registry.npmjs.org/tailwindcss/-/tailwindcss-4.3.5.tgz,,,design-tokens/tailwindcss,batch 2
+jakubkrehel-skills,better-* interface suite,skills,rehosted,,MIT,https://github.com/jakubkrehel/skills,,,skills/jakubkrehel-skills,batch 2
+taste-skill,design-taste-frontend,skills,rehosted,,MIT,https://github.com/Leonxlnx/taste-skill,,,skills/taste-skill,batch 2
+taste-skill-classics,taste-skill-classics,skills,rehosted,,MIT,https://github.com/Leonxlnx/taste-skill-classics,,,skills/taste-skill-classics,batch 2
+hallmark,hallmark,skills,rehosted,,MIT,https://github.com/nutlope/hallmark,,,skills/hallmark,batch 2
+unslop,unslop,skills,rehosted,,CC-BY-4.0,https://github.com/heydamir/unslop,,,skills/unslop,batch 2
+remocn,Remocn,skills,rehosted,,MIT,https://github.com/Remocn/remocn,,,skills/remocn,batch 2
+gsap-skills,GSAP AI Skills,skills,rehosted,,MIT,https://github.com/greensock/gsap-skills,,,skills/gsap-skills,batch 2
+remotion-skills,Remotion Agent Skills,skills,rehosted,,No licence stated in the repo,https://github.com/remotion-dev/skills,,,skills/remotion-skills,batch 2
+mengto-skills,"MengTo Skills (no-ai-design-slop, audit, optimize, cinematic)",skills,rehosted,,MIT,https://github.com/mengto/skills,,,skills/mengto-skills,batch 2
+ui-ux-pro-max,ui-ux-pro-max,skills,rehosted,,MIT,https://github.com/nextlevelbuilder/ui-ux-pro-max-skill,,,skills/ui-ux-pro-max,batch 2
+web-quality-skills,web-quality-skills,skills,rehosted,,MIT,https://github.com/addyosmani/web-quality-skills,,,skills/web-quality-skills,batch 2
+ui-ux-agent-skills,ui-ux-agent-skills,skills,rehosted,,MIT,https://github.com/Kaivian/ui-ux-agent-skills,,,skills/ui-ux-agent-skills,batch 2
+awesome-motion-design-agent-skills,awesome-motion-design-agent-skills,skills,rehosted,,CC0-1.0,https://github.com/frankxai/awesome-motion-design-agent-skills,,,skills/awesome-motion-design-agent-skills,batch 2
+impeccable,impeccable,skills,rehosted,,Apache-2.0,https://github.com/pbakaus/impeccable,,,skills/impeccable,batch 2
+emilkowalski-skills,Emil Kowalski skills,skills,rehosted,,MIT,https://github.com/emilkowalski/skills,,,skills/emilkowalski-skills,batch 2
+vercel-agent-skills,"Vercel agent skills (web-design-guidelines, react-best-practices)",skills,rehosted,,No licence stated in the repo,https://github.com/vercel-labs/agent-skills,,,skills/vercel-agent-skills,batch 2
+anthropic-skills-full,Anthropic skills (full repo),skills,rehosted,,Apache-2.0 (LICENSE.txt inside each skill folder),https://github.com/anthropics/skills,,,skills/anthropic-skills-full,batch 2
+superpowers-full,Superpowers (full repo),skills,rehosted,,MIT,https://github.com/obra/superpowers,,,skills/superpowers-full,batch 2
+awesome-design-md,awesome-design-md,skills,rehosted,,MIT,https://github.com/VoltAgent/awesome-design-md,,,skills/awesome-design-md,batch 2
+awesome-cursorrules,awesome-cursorrules,skills,rehosted,,CC0-1.0,https://github.com/PatrickJS/awesome-cursorrules,,,skills/awesome-cursorrules,batch 2
+llms-txt,llms.txt proposal,skills,rehosted,,Apache-2.0,https://github.com/AnswerDotAI/llms-txt,,,skills/llms-txt,batch 2
+iconify-mcp-server,Iconify MCP Server (community),mcp,rehosted,,AGPL-3.0 + GPL-3.0,https://github.com/imjac0b/iconify-mcp-server,,,mcp/iconify-mcp-server,batch 2
+storybook-mcp,Storybook MCP,mcp,rehosted,,MIT,https://github.com/storybookjs/mcp,,,mcp/storybook-mcp,batch 2
+mcp-reference-servers,MCP reference servers (full repo),mcp,rehosted,,MIT + Apache-2.0 + CC-BY-4.0,https://github.com/modelcontextprotocol/servers,,,mcp/mcp-reference-servers,batch 2
+awesome-mcp-servers,awesome-mcp-servers,directories,rehosted,,MIT,https://github.com/punkpeye/awesome-mcp-servers,,,directories/awesome-mcp-servers,batch 2
+awesome-claude-code,awesome-claude-code,directories,rehosted,,"CC-BY-NC-ND-4.0 (non-commercial, no derivatives)",https://github.com/hesreallyhim/awesome-claude-code,,,directories/awesome-claude-code,batch 2
+awesome-shadcn-ui,awesome-shadcn-ui,directories,rehosted,,MIT,https://github.com/birobirobiro/awesome-shadcn-ui,,,directories/awesome-shadcn-ui,batch 2

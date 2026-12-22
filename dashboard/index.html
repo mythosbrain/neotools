@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#1d3b8b">
+  <title>neotools</title>
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.dataset.theme = localStorage.getItem("nt-theme") || "light";</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <aside class="side" aria-label="Sections">
+    <div class="brand"><span class="brand-mark" aria-hidden="true"></span><span class="brand-name">neotools</span></div>
+    <nav id="nav" class="nav"></nav>
+    <div class="side-foot" id="side-foot"></div>
+  </aside>
+
+  <div class="shell">
+    <header class="top">
+      <label class="search" for="q">
+        <span class="sr-only">Search this view</span>
+        <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search">
+        <kbd>/</kbd>
+      </label>
+      <button class="pal-btn" id="pal-open" type="button" aria-label="Find anything"><span>Find anything</span><kbd>⌘K</kbd></button>
+      <button class="icon-btn" id="sound" type="button"></button>
+      <button class="icon-btn" id="theme" type="button"></button>
+    </header>
+    <main id="main" tabindex="-1"></main>
+  </div>
+
+  <div class="scrim" id="scrim"></div>
+  <aside class="panel" id="panel" aria-hidden="true" aria-labelledby="panel-title" role="dialog" aria-modal="true">
+    <button class="panel-close icon-btn" id="panel-close" aria-label="Close">✕</button>
+    <div id="panel-body"></div>
+  </aside>
+  <section class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Preview">
+    <button class="modal-close icon-btn" id="modal-close" aria-label="Close">✕</button>
+    <div id="modal-body"></div>
+  </section>
+
+  <dialog class="palette" id="palette" aria-label="Find anything">
+    <div class="pal-box">
+      <input id="pal-q" type="text" aria-label="Find anything" autocomplete="off" spellcheck="false" placeholder="Jump to a library, component, skill, icon set or font" role="combobox" aria-controls="pal-list" aria-expanded="true">
+      <ul id="pal-list" role="listbox"></ul>
+      <p class="pal-foot"><kbd>↑</kbd><kbd>↓</kbd> to move, <kbd>Enter</kbd> to open, <kbd>Esc</kbd> to close</p>
+    </div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

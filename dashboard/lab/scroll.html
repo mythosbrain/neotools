@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="lab.css"><link rel="stylesheet" href="/effects/lenis/dist/lenis.css"><link rel="stylesheet" href="/effects/aos/dist/aos.css">
+<style>html,body{overflow:auto}section{min-height:60vh;display:grid;place-items:center}.card{width:70%;padding:26px;border-radius:14px;background:#1d3b8b;font:500 18px system-ui;text-align:center}</style>
+<section><p>Scroll inside this box</p></section>
+<section><div class="card" data-aos="fade-up">AOS fades this in</div></section>
+<section><div class="card" data-aos="zoom-in">Lenis smooths the scroll</div></section>
+<section><div class="card" data-aos="flip-left">and this one flips</div></section>
+<section><div class="card" data-aos="fade-right">That's the end</div></section>
+<script src="/effects/lenis/dist/lenis.min.js"></script><script src="/effects/aos/dist/aos.js"></script>
+<script>const l = new Lenis({ autoRaf: true }); AOS.init({ duration: 700, once: false });</script>

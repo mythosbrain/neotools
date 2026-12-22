@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="lab.css"><link rel="stylesheet" href="/effects/spinkit/spinkit.min.css">
+<style>:root{--sk-color:#9fb8f2;--sk-size:34px}.w{display:grid;grid-template-columns:repeat(4,60px);gap:26px 30px;place-items:center}</style>
+<div class="center"><div class="w" id="w"></div></div>
+<script>
+const spec = { plane: 0, chase: ["chase-dot", 6], bounce: ["bounce-dot", 2], wave: ["wave-rect", 5], pulse: 0, flow: ["flow-dot", 3], swing: ["swing-dot", 2],
+  circle: ["circle-dot", 12], "circle-fade": ["circle-fade-dot", 12], grid: ["grid-cube", 9], fold: ["fold-cube", 4], wander: ["wander-cube", 3] };
+const w = document.getElementById("w");
+for (const [k, v] of Object.entries(spec)) { const el = document.createElement("div"); el.className = "sk-" + k; el.title = "sk-" + k;
+  if (v) for (let i = 0; i < v[1]; i++) el.append(Object.assign(document.createElement("div"), { className: "sk-" + v[0] })); w.append(el); }
+</script>

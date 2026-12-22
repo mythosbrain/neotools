@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="lab.css">
+<div class="center"><p style="opacity:.7">Click anywhere</p></div>
+<script src="/effects/canvas-confetti/dist/confetti.browser.js"></script>
+<script>
+const fire = (x = .5, y = .6) => confetti({ particleCount: 90, spread: 75, origin: { x, y }, colors: ["#f4c542", "#ffffff", "#7fa2f0", "#3a6fd8"] });
+document.addEventListener("click", (e) => fire(e.clientX / innerWidth, e.clientY / innerHeight));
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) { fire(); setInterval(() => fire(Math.random() * .6 + .2, .7), 2600); }
+</script>

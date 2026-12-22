@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="lab.css"><link rel="stylesheet" href="/effects/animate.css/animate.min.css">
+<style>.w{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;padding:20px;max-width:560px}.w span{padding:8px 12px;border-radius:8px;background:#1d3b8b;font:500 14px system-ui;cursor:pointer;--animate-duration:.9s}</style>
+<div class="center"><div class="w" id="w"></div></div>
+<script>
+const names = ["bounce","flash","pulse","rubberBand","shakeX","headShake","swing","tada","wobble","jello","heartBeat","backInDown","bounceIn","flipInX","lightSpeedInRight","rotateIn","jackInTheBox","rollIn","zoomIn","slideInUp"];
+const w = document.getElementById("w");
+const play = (el) => { el.className = ""; void el.offsetWidth; el.className = "animate__animated animate__" + el.textContent; };
+for (const n of names) { const s = document.createElement("span"); s.textContent = n; s.onclick = () => play(s); w.append(s); }
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) { let i = 0; setInterval(() => play(w.children[i++ % names.length]), 700); }
+</script>

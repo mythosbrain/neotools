@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="lab.css">
+<div id="v" style="position:fixed;inset:0"></div>
+<script type="module">
+import * as THREE from "/effects/three/build/three.module.js";
+window.THREE = THREE;
+const s = document.createElement("script"); s.src = "/effects/vanta/dist/vanta.net.min.js";
+s.onload = () => { try { VANTA.NET({ el: "#v", THREE, color: 0x9fb8f2, backgroundColor: 0x0f1d47, points: 11, maxDistance: 22, spacing: 17, mouseControls: true }); }
+  catch (e) { document.body.textContent = "Vanta needs an older three.js than the one in your library."; } };
+document.body.append(s);
+</script>

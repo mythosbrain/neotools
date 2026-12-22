@@ -1,0 +1,15 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="lab.css">
+<script type="module">
+import * as THREE from "/effects/three/build/three.module.js";
+const r = new THREE.WebGLRenderer({ antialias: true }); r.setPixelRatio(Math.min(devicePixelRatio, 2)); document.body.append(r.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color("#0f1d47");
+const cam = new THREE.PerspectiveCamera(45, 1, .1, 100); cam.position.z = 6;
+const mesh = new THREE.Mesh(new THREE.TorusKnotGeometry(1.2, .38, 220, 32), new THREE.MeshStandardMaterial({ color: "#f4c542", metalness: .55, roughness: .25 }));
+scene.add(mesh, new THREE.AmbientLight("#8aa1dc", .6));
+const key = new THREE.DirectionalLight("#ffffff", 2.2); key.position.set(3, 4, 5); scene.add(key);
+const rim = new THREE.PointLight("#3a6fd8", 30); rim.position.set(-4, -2, 2); scene.add(rim);
+const size = () => { r.setSize(innerWidth, innerHeight); cam.aspect = innerWidth / innerHeight; cam.updateProjectionMatrix(); };
+addEventListener("resize", size); size();
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+r.setAnimationLoop((t) => { if (!still) { mesh.rotation.x = t / 2400; mesh.rotation.y = t / 1600; } r.render(scene, cam); });
+</script>
