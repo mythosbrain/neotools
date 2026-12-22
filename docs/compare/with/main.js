@@ -112,14 +112,15 @@ function read() {
   if (sky && key !== skyKey) { skyKey = key; sky.setUniforms({ u_colors: skyAt(S.night, S.dawn) }); }
   push = clamp(push + Math.abs(y - lastY) * .05, 0, 14); lastY = y;
 }
-let prev = 0;
+let prev = 0, awake = !still, ticking = false;
+const wake = () => { if (awake && !ticking) { ticking = true; requestAnimationFrame(frame); } };
 function frame(now) {
   const dt = Math.min(50, now - prev) / 16.7; prev = now;
   read(); push *= .93 ** dt; travel += (3 + push) * dt; draw(now / 1000);
-  requestAnimationFrame(frame);
+  ticking = false; wake();
 }
 addEventListener("resize", () => { size(); read(); draw(0); }); size();
-if (still) { read(); draw(0); addEventListener("scroll", () => { read(); draw(0); }, { passive: true }); } else requestAnimationFrame(frame);
+if (still) { read(); draw(0); addEventListener("scroll", () => { read(); draw(0); }, { passive: true }); } else { wake(); new IntersectionObserver(([e]) => { awake = e.isIntersecting; wake(); }).observe($("#sky")); } // rest while nobody can see it
 
 // ---------- split-flap board, adapted from Kokonut UI's split-flap text (MIT) ----------
 const LETTERS = " ABCDEFGHIJKLMNOPQRSTUVWXYZ", DIGITS = " 0123456789:", FLIP = 44;

@@ -7,6 +7,7 @@
 <meta name="description" content="One brief, built twice by the same AI agent. Drag the line to compare the page made without neotools and the page made with it.">
 <meta name="theme-color" content="#1d3b8b">
 <link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="../stage.css">
 <link rel="stylesheet" href="compare.css">
 </head>
 <body>
@@ -24,7 +25,7 @@
 
   <div class="stage" id="stage">
     <iframe id="without" src="without/" title="The page built without neotools" loading="eager"></iframe>
-    <iframe id="with" src="with/" title="The page built with neotools" loading="eager"></iframe>
+    <iframe id="with" class="with" src="with/" title="The page built with neotools" loading="eager"></iframe>
     <span class="tag left" id="tagL">Without neotools</span>
     <span class="tag right" id="tagR">With neotools</span>
     <div class="slider" id="slider" role="slider" tabindex="0" aria-label="Comparison line" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="Half and half">

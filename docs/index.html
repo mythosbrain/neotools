@@ -10,6 +10,7 @@
 <meta property="og:description" content="Free skills, components, icons, fonts and effects in one folder, with one short prompt for any agent.">
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="stage.css">
 <link rel="stylesheet" href="home.css">
 </head>
 <body>
@@ -38,12 +39,20 @@
 </div>
 
 <section class="versus">
-  <div class="v-text"><h2>Same words. Different parts.</h2><p class="lede">Claude built this page twice, with and without neotools. Move across the picture, then open the real pages and drag the line yourself.</p><a class="btn" href="compare/">Compare the two pages</a></div>
-  <a class="v-stage" href="compare/" aria-label="Compare the two pages">
-    <img src="img/without.webp" width="1280" height="720" alt="The page without neotools: a purple banner with centred white text" loading="lazy">
-    <img class="v-with" src="img/with.webp" width="1280" height="720" alt="The page with neotools: a dusk sky, huge lettering and a lit night train" loading="lazy">
-    <span class="v-line"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 7-5 5 5 5" /> <path d="m15 7 5 5-5 5" /></svg></span></span>
-  </a>
+  <div class="v-text"><h2>Same words. Different parts.</h2><p class="lede">Claude built this page twice, with and without neotools. Both are running live below. Drag the line, and keep scrolling to move through them.</p><a class="btn" href="compare/">Compare the two pages</a></div>
+  <div class="v-pin">
+    <div class="stage" id="stage">
+      <img src="img/without.webp" width="2400" height="1350" alt="" loading="lazy">
+      <iframe id="without" data-src="compare/without/" title="The page built without neotools" inert></iframe>
+      <img class="with" src="img/with.webp" width="2400" height="1350" alt="" loading="lazy">
+      <iframe id="with" class="with" data-src="compare/with/" title="The page built with neotools" inert></iframe>
+      <span class="tag left" id="tagL">Without neotools</span>
+      <span class="tag right" id="tagR">With neotools</span>
+      <div class="slider" id="slider" role="slider" tabindex="0" aria-label="Comparison line" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="Half and half">
+        <span class="grip"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 7-5 5 5 5M15 7l5 5-5 5"/></svg></span>
+      </div>
+    </div>
+  </div>
 </section>
 
 <section class="prompt" id="prompt">
@@ -80,5 +89,6 @@
 <footer class="site-foot"><p>neotools is free and MIT licensed. The libraries it downloads keep their own licences. This page uses Space Grotesk, IBM Plex and Lucide from the folder; <a href="https://github.com/mythosbrain/neotools/tree/main/docs/licences">see their licences</a>.</p><a href="compare/">With and without</a><a href="https://github.com/mythosbrain/neotools">GitHub</a></footer>
 <script type="module" src="tiles.js"></script>
 <script type="module" src="home.js"></script>
+<script type="module" src="versus.js"></script>
 </body>
 </html>

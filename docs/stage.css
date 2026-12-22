@@ -1,0 +1,12 @@
+.stage { position: relative; margin: 0 var(--pad); height: min(78vh, 860px); height: min(78svh, 860px); border-radius: 16px; overflow: hidden; background: #fff; box-shadow: 0 0 0 1px #ffffff40, 0 30px 70px #0a174099; --x: 100%; isolation: isolate; }
+.stage iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: #fff; }
+.stage .with { clip-path: inset(0 0 0 var(--x)); background: #0b0d2a; }
+.stage.busy iframe { pointer-events: none; }
+.slider { position: absolute; top: 0; bottom: 0; left: var(--x); width: 56px; margin-left: -28px; cursor: ew-resize; touch-action: none; }
+.slider::before { content: ""; position: absolute; top: 0; bottom: 0; left: 26px; width: 4px; background: var(--signal); }
+.grip { position: absolute; left: 0; top: 50%; width: 56px; height: 56px; margin-top: -28px; border-radius: 50%; background: var(--signal); color: var(--ink); display: grid; place-items: center; box-shadow: 0 6px 22px #0006; transition: transform .3s var(--ease); }
+.grip .i { width: 28px; height: 28px; } .slider:hover .grip { transform: scale(1.08); } .busy .grip { transform: scale(.94); }
+.slider:focus-visible { outline: 0; } .slider:focus-visible .grip { box-shadow: 0 0 0 4px var(--ink), 0 0 0 7px var(--paper); }
+.tag { position: absolute; bottom: 16px; padding: 9px 15px; border-radius: 8px; font: 600 15px/1 "IBM Plex Sans", sans-serif; transition: opacity .25s; pointer-events: none; }
+.tag.left { left: 16px; background: var(--ink); color: #fff; } .tag.right { right: 16px; background: var(--signal); color: var(--ink); } .tag.off { opacity: 0; }
+@media (max-width: 820px) { .stage { margin: 0 10px; height: 72vh; height: 72svh; } .tag { bottom: 10px; font-size: 13px; padding: 8px 11px; } .tag.left { left: 10px; } .tag.right { right: 10px; } }

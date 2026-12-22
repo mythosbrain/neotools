@@ -1,13 +1,6 @@
 const $ = (s) => document.querySelector(s), still = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x) e.textContent = x; return e; };
 
-// ---------- the picture with the line: it sways, then follows the pointer ----------
-const vs = $(".v-stage"); let over = false, x = 62, to = 62, near = false;
-new IntersectionObserver(([e]) => { const was = near; near = e.isIntersecting; if (near && !was && !still) requestAnimationFrame(sway); }, { threshold: .15 }).observe(vs);
-vs.addEventListener("pointermove", (e) => { over = true; const r = vs.getBoundingClientRect(); to = Math.min(97, Math.max(3, (e.clientX - r.left) / r.width * 100)); if (still) vs.style.setProperty("--x", to + "%"); });
-vs.addEventListener("pointerleave", () => { over = false; });
-function sway(t) { if (!over) to = 50 + Math.sin(t / 1700) * 27; x += (to - x) * (over ? .2 : .05); vs.style.setProperty("--x", x.toFixed(2) + "%"); if (near) requestAnimationFrame(sway); }
-
 // ---------- skills and the prompt ----------
 const SKILLS = [["frontend-design", "Clear, deliberate page design"], ["animation-vocabulary", "The right name for every kind of motion"], ["accessibility-review", "Checks a page against WCAG 2.1 AA"], ["apple-design", "Fluid, physical interfaces for the web"], ["ai-interface-patterns", "Chat, streaming and tool calls that feel clear"]];
 const on = new Set(["frontend-design"]), pre = $("#prompt-text");
