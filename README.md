@@ -2,6 +2,8 @@
 
 Agent skills and free design assets in one folder on your computer. Paste one short prompt into any AI agent and it knows how to use them. A local dashboard shows what your agents are using right now.
 
+**[See the website](https://mythosbrain.github.io/neotools/)**, or [compare the same page built with and without neotools](https://mythosbrain.github.io/neotools/compare/).
+
 ![The Live page: one agent blocked with a needs-review flag, another building a pricing page](docs/live.jpg)
 
 You need Python 3.8 or newer. There is nothing else to install.
