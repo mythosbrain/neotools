@@ -62,3 +62,11 @@ The website in `docs/` is in the repository but not in `neotools.zip`. It uses t
 - Big Shoulders, Familjen Grotesk, Space Grotesk and IBM Plex (SIL Open Font License 1.1)
 - Lucide (ISC): icons
 - Kenney Interface Sounds (CC0): the lamp click
+
+The library page (`docs/library/`) shows small samples drawn from the libraries it lists. Each row names the library, its licence and its project:
+
+- Six icons from each icon set, simplified to plain shapes. These need credit by name: Font Awesome Free (icons CC-BY-4.0, Fonticons Inc.), Twemoji (drawings CC-BY-4.0, Twitter, Inc. and other contributors), and OpenMoji (CC-BY-SA-4.0, the OpenMoji project at HfG Schwäbisch Gmünd)
+- The Iconify row shows a house from Pixelarticons (MIT), MingCute (Apache-2.0), Carbon (Apache-2.0), BoxIcons Solid (MIT), Remix Icon (Apache-2.0) and Phosphor (MIT)
+- Brand logos from Simple Icons and SVGL belong to their owners and are shown only as examples of those sets
+- Font samples are outlines drawn from each font (SIL Open Font License 1.1)
+- Sound waves and colour strips are drawn from the libraries' own files

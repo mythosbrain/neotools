@@ -17,6 +17,7 @@
 !/neotools-mcp/
 !/docs/
 !/tests/
+!/tools/
 
 # Made on each computer by the scan
 /dashboard/data.json

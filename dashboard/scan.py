@@ -11,7 +11,7 @@ import csv, json, os, re, sys, time, xml.etree.ElementTree as ET
 
 ROOT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(__file__), ".."))
 DASH = os.path.join(ROOT, "dashboard")
-SKIP_TOP = {"dashboard", "ai-agent-library", "node_modules", "neotools-mcp", "video", "docs", "tests"}
+SKIP_TOP = {"dashboard", "ai-agent-library", "node_modules", "neotools-mcp", "video", "docs", "tests", "tools"}
 SKIP_DIRS = {".git", "node_modules", ".github", ".next", ".turbo"}
 AUDIO = {".mp3", ".wav", ".ogg", ".m4a", ".flac", ".aac", ".opus"}
 FONT = {".woff2", ".woff", ".ttf", ".otf"}

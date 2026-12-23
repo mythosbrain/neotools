@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The neotools library: {{TOTAL}} free libraries to search</title>
+<meta name="description" content="Search all {{TOTAL}} free libraries in neotools: components, skills, effects, fonts, icons, MCP servers and sounds, with the licence and size of each one.">
+<meta name="theme-color" content="#1d3b8b">
+<meta property="og:title" content="{{TOTAL}} free libraries your AI agent can use">
+<meta property="og:description" content="Search components, skills, effects, fonts, icons and sounds, with the licence and size of each one.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="neotools">
+<meta property="og:url" content="https://neotools.space/library/">
+<meta property="og:image" content="https://neotools.space/img/library-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Look inside the folder: {{TOTAL}} small tiles, one for each library, piled up by category.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://neotools.space/library/">
+<link rel="icon" href="../img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="library.css">
+</head>
+<body>
+<!-- This file is written by tools/library_page.py. Change the template or libraries.json, not this page. -->
+<header class="bar">
+  <a class="mark" href="../"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true">{{BOX}}</svg></span>neotools</a>
+  <a class="hide" href="../">Home</a>
+  <a class="hide" href="../compare/">With and without</a>
+  <a class="hide" href="https://github.com/mythosbrain/neotools">GitHub</a>
+  <a class="btn" href="../#start">Get neotools</a>
+</header>
+<main>
+<div class="top">
+  <div class="say"><h1>Look inside the folder.</h1><p class="lede">{{TOTAL}} free libraries, one tile each. Search by name, or for a thing you need: a dialog, a rocket, an Arabic font.</p></div>
+  <div class="bins" role="group" aria-label="Show one kind">
+{{BINS}}
+  </div>
+  <div class="tip" aria-hidden="true"></div>
+</div>
+<div class="find"><form role="search" action="./"><svg class="i" viewBox="0 0 24 24" aria-hidden="true">{{SEARCH}}</svg><label class="sr" for="q">Search the library</label><input id="q" name="q" type="search" placeholder="Search the library" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button class="x" type="button" aria-label="Clear the search" hidden><svg class="i" viewBox="0 0 24 24" aria-hidden="true">{{X}}</svg></button></form><p class="n" role="status">{{TOTAL}} libraries</p></div>
+<div class="sheet">
+{{LIST}}
+<div class="none" hidden><h2>Nothing in the folder matches that.</h2><p>Try a shorter word, or <a href="https://github.com/mythosbrain/neotools/issues">ask for it on GitHub</a>.</p><button class="btn" type="button">Show everything</button></div>
+<p class="foot">"Copy prompt" works once neotools is on your computer. <a href="../#start">Get neotools</a> first, then paste the prompt into your agent. Sizes are after unpacking. Names inside each library come from its files, so a few may be internal parts.</p>
+</div>
+</main>
+<footer class="site-foot"><p>neotools is free and MIT licensed. The libraries keep their own licences and belong to their authors. The samples on this page are drawn from each library's own files; <a href="https://github.com/mythosbrain/neotools/blob/main/THIRD-PARTY.md">see the credits</a>.</p><a href="https://github.com/mythosbrain/neotools">GitHub</a></footer>
+<script type="module" src="library.js"></script>
+</body>
+</html>
