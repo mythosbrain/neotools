@@ -15,7 +15,7 @@ For agents without MCP:
 
 Needs Python 3.8 or newer and nothing else. Everything stays on this computer.
 """
-import argparse, concurrent.futures as cf, hashlib, importlib.util, json, os, re, shutil, subprocess, sys, tarfile, tempfile, time, urllib.request, zipfile
+import argparse, concurrent.futures as cf, hashlib, http.client, importlib.util, json, os, re, shutil, subprocess, sys, tarfile, tempfile, time, urllib.request, zipfile
 
 ROOT = os.path.dirname(os.path.realpath(__file__))
 os.environ["NEOTOOLS_ROOT"] = ROOT
@@ -40,10 +40,19 @@ def size(mb): return f"{mb / 1000:.1f} GB" if mb >= 1000 else f"{mb:.0f} MB"
 def fetch(url, dest):
     host = re.match(r"https://([^/]+)/", url)
     if not host or host.group(1) not in HOSTS: raise ValueError(f"not an allowed download address: {url}")
-    if shutil.which("curl"):          # uses the system's certificates, which some Python installs lack
-        subprocess.run(["curl", "-fsSL", "--retry", "3", "--retry-delay", "2", "--proto", "=https", "--proto-redir", "=https", "-o", dest, url], check=True, capture_output=True)
-    else:
-        with urllib.request.urlopen(url, timeout=60) as r, open(dest, "wb") as f: shutil.copyfileobj(r, f)
+    for wait in (2, 5, None):
+        try:
+            if shutil.which("curl"):          # uses the system's certificates, which some Python installs lack
+                subprocess.run(["curl", "-fsSL", "--retry", "3", "--retry-delay", "2", "--proto", "=https", "--proto-redir", "=https", "-o", dest, url], check=True, capture_output=True)
+            else:
+                with urllib.request.urlopen(url, timeout=60) as r, open(dest, "wb") as f:
+                    shutil.copyfileobj(r, f); want = r.headers.get("Content-Length")
+                if want and os.path.getsize(dest) != int(want): raise OSError("the connection dropped partway")
+            return
+        except (subprocess.CalledProcessError, OSError, http.client.HTTPException) as e:
+            gone = getattr(e, "returncode", 0) == 22 or 400 <= (getattr(e, "code", 0) or 0) < 500      # the server said no: trying again won't help
+            if gone or wait is None: raise
+            time.sleep(wait)
 
 def unpack(tgz, dest, cap):
     """Unpack plain files only, minus the top folder. Links, devices and paths that escape are skipped."""
@@ -52,6 +61,7 @@ def unpack(tgz, dest, cap):
         for m in t:
             parts = [p for p in m.name.replace("\\", "/").split("/") if p not in ("", ".")][1:]
             if not m.isreg() or not parts or ".." in parts or ":" in parts[0]: continue
+            if os.name == "nt" and any(":" in p for p in parts): continue      # "file:name" is a hidden stream there
             total += m.size
             if total > cap: raise ValueError("much bigger than expected, stopped")
             out = os.path.join(base, *parts)
@@ -76,7 +86,12 @@ def get_one(l):
         with open(os.path.join(part, "CREDIT.md"), "w", encoding="utf-8") as f:
             f.write(f"# {l['name']}\n\n- Source: {l['source']}\n- Licence: {l['licence']}\n- Credit: {l['credit']}\n\n"
                     f"Downloaded {time.strftime('%Y-%m-%d')} from the original source. Check the licence before reusing; keep it and name the project.\n")
-        shutil.rmtree(dest, ignore_errors=True); os.rename(part, dest)
+        shutil.rmtree(dest, ignore_errors=True)
+        for wait in (0.5, 1, 2, None):
+            try: os.rename(part, dest); break
+            except PermissionError:            # Windows: a virus scanner can hold new files for a moment
+                if os.name != "nt" or wait is None: raise
+                time.sleep(wait)
         return "ok"
     except subprocess.CalledProcessError as e:
         shutil.rmtree(part, ignore_errors=True); return "FAILED: " + (e.stderr or b"").decode(errors="replace").strip()[-120:]
@@ -104,7 +119,7 @@ def download(want):
     return 1 if failed else 0
 
 def scan():
-    r = subprocess.run([sys.executable, "-I", os.path.join(ROOT, "dashboard", "scan.py"), ROOT], capture_output=True, text=True)
+    r = subprocess.run([sys.executable, "-I", os.path.join(ROOT, "dashboard", "scan.py"), ROOT], capture_output=True, encoding="utf-8", errors="replace")
     if r.returncode: print("The scan failed:\n" + r.stderr[-800:])
     else: print("Library indexed: " + r.stdout.split(";")[0].strip())
     return r.returncode
@@ -239,7 +254,7 @@ def cmd_doctor(a):
     idx = os.path.isfile(os.path.join(ROOT, "dashboard", "data.json"))
     check(idx, "Library index is there", "No index yet. Run: neotools.py start")
     if idx:
-        r = subprocess.run([sys.executable, "-I", os.path.join(ROOT, "neotools-mcp", "server.py"), "--call", "library_overview"], capture_output=True, text=True)
+        r = subprocess.run([sys.executable, "-I", os.path.join(ROOT, "neotools-mcp", "server.py"), "--call", "library_overview"], capture_output=True, encoding="utf-8", errors="replace")
         check(r.returncode == 0, "MCP server answers", "The MCP server failed: " + (r.stderr or "")[-200:])
     port = kit.current_port()
     print(("ok    Dashboard is running on port %d" if running(port) else "note  Dashboard isn't running (port %d). Start it with: neotools.py start") % port)

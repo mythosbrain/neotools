@@ -16,7 +16,8 @@ def main():
     tmp = os.path.realpath(tempfile.mkdtemp(prefix="neotools test "))      # a space in the path, on purpose
     skills = os.path.join(tmp, "skills"); root = os.path.join(tmp, "neotools"); srv = None
     os.makedirs(os.path.join(skills, "my-own")); open(os.path.join(skills, "my-own", "SKILL.md"), "w").close()
-    env = dict(os.environ, NEOTOOLS_SKILLS_DIR=skills, PYTHONIOENCODING="utf-8"); env.pop("NEOTOOLS_ROOT", None)
+    env = dict(os.environ, NEOTOOLS_SKILLS_DIR=skills, PYTHONIOENCODING="cp1252")      # what Windows uses, so text problems show up everywhere
+    env.pop("NEOTOOLS_ROOT", None)
     run = lambda *a: subprocess.run([sys.executable, *a], cwd=root, env=env, stdin=subprocess.DEVNULL, capture_output=True, text=True, encoding="utf-8", errors="replace")
     try:
         r = subprocess.run([sys.executable, os.path.join(REPO, "neotools.py"), "pack"], capture_output=True, text=True)
@@ -47,6 +48,13 @@ def main():
         check("no download failed", "FAILED" not in out, out[-1500:])
 
         r = run("-I", os.path.join("neotools-mcp", "server.py"), "--selftest"); check("MCP self-test", r.returncode == 0, r.stdout[-800:] + r.stderr[-400:])
+        word = "caf\u00e9 \u2192 \u0645\u0643\u062a\u0628\u0629"
+        talk = [{"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {"protocolVersion": "2025-06-18", "capabilities": {}, "clientInfo": {"name": "talk", "version": "1"}}},
+                {"jsonrpc": "2.0", "id": 2, "method": "tools/list"}, {"jsonrpc": "2.0", "id": 3, "method": "tools/call", "params": {"name": "search", "arguments": {"query": word}}}]
+        r = subprocess.run([sys.executable, os.path.join("neotools-mcp", "server.py")], cwd=root, env=env, capture_output=True, input="".join(json.dumps(m, ensure_ascii=False) + "\n" for m in talk).encode("utf-8"))
+        try: ans = [json.loads(line) for line in r.stdout.decode("utf-8").splitlines()]; ok = [a["id"] for a in ans] == [1, 2, 3] and all("result" in a for a in ans) and word in json.dumps(ans[2], ensure_ascii=False)
+        except ValueError as e: ans, ok = e, False
+        check("an agent can talk to the MCP server in UTF-8", ok, str(ans)[-600:] + r.stderr.decode("utf-8", "replace")[-400:])
         r = run("neotools.py", "doctor"); check("doctor", r.returncode == 0, r.stdout)
         r = run("neotools.py", "find", "button"); check("find", r.returncode == 0 and "button" in r.stdout, r.stdout[-300:] + r.stderr[-300:])
         r = run("neotools.py", "prompt", "--skills", "frontend-design"); check("mini prompt has this folder's path", root in r.stdout, r.stdout + r.stderr[-300:])

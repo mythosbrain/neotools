@@ -46,7 +46,8 @@ def read_only_tools():
     return [t for t in mcp().TOOLS if t[5].get("readOnlyHint")]
 
 class Handler(http.server.SimpleHTTPRequestHandler):
-    extensions_map = {**http.server.SimpleHTTPRequestHandler.extensions_map, ".js": "text/javascript", ".mjs": "text/javascript", ".woff2": "font/woff2"}
+    extensions_map = {**http.server.SimpleHTTPRequestHandler.extensions_map, ".js": "text/javascript", ".mjs": "text/javascript", ".woff2": "font/woff2",
+                      ".html": "text/html", ".css": "text/css", ".json": "application/json", ".svg": "image/svg+xml"}      # Windows can list these wrongly
 
     def end_headers(self):
         self.send_header("Cache-Control", "no-store")

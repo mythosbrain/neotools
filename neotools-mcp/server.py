@@ -804,7 +804,7 @@ def t_rescan_library(a):
     scan = os.path.join(DASH, "scan.py")
     if not os.path.isfile(scan): raise ToolError("dashboard/scan.py is missing.")
     t0 = time.time()
-    r = subprocess.run([sys.executable, "-I", scan, ROOT], capture_output=True, text=True, timeout=600)
+    r = subprocess.run([sys.executable, "-I", scan, ROOT], capture_output=True, encoding="utf-8", errors="replace", timeout=600)
     if r.returncode != 0: raise ToolError("Scan failed: " + (r.stderr or r.stdout)[-800:])
     global IDX
     IDX = None
@@ -1083,6 +1083,9 @@ def cli(argv):
     print("usage: server.py [--list | --call TOOL '{json}' | --selftest]  (no arguments: MCP over stdio)", file=sys.stderr); return 2
 
 def main():
+    for s in (sys.stdin, sys.stdout, sys.stderr):      # MCP is UTF-8; Windows would use its own code page
+        try: s.reconfigure(encoding="utf-8", errors="replace", **({"newline": "\n"} if s is sys.stdout else {}))
+        except (AttributeError, ValueError): pass
     if len(sys.argv) > 1: sys.exit(cli(sys.argv[1:]))
     log(f"started, library at {ROOT}")
     import atexit
