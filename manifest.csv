@@ -199,7 +199,6 @@ copilotkit-react-ui,CopilotKit React UI,components,rehosted,,MIT,https://registr
 copilotkit-react-core,CopilotKit React Core,components,rehosted,,MIT,https://registry.npmjs.org/@copilotkit/react-core/-/react-core-1.93.0.tgz,,,components/copilotkit-react-core,batch 2
 ant-design-x,Ant Design X,components,rehosted,,MIT,https://github.com/ant-design/x,,,components/ant-design-x,batch 2
 hextaui,HextaUI,components,rehosted,,MIT,https://github.com/preetsuthar17/HextaUI,,,components/hextaui,batch 2
-mynaui,MynaUI,components,rehosted,,MIT (package.json),https://github.com/praveenjuge/mynaui,,,components/mynaui,batch 2
 ui-layouts,UI Layouts,components,rehosted,,MIT,https://github.com/ui-layouts/uilayouts,,,components/ui-layouts,batch 2
 openai-chatkit-js,OpenAI ChatKit,components,rehosted,,Apache-2.0,https://github.com/openai/chatkit-js,,,components/openai-chatkit-js,batch 2
 promptline-ui,Promptline UI,components,rehosted,,MIT,https://github.com/uisuleman/promptline-ui,,,components/promptline-ui,batch 2

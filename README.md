@@ -2,7 +2,7 @@
 
 Agent skills and free design assets in one folder on your computer. Paste one short prompt into any AI agent and it knows how to use them. A local dashboard shows what your agents are using right now.
 
-**[See the website](https://neotools.space/)**, [search all 201 libraries](https://neotools.space/library/), or [compare the same page built with and without neotools](https://neotools.space/compare/).
+**[See the website](https://neotools.space/)**, [search all 200 libraries](https://neotools.space/library/), or [compare the same page built with and without neotools](https://neotools.space/compare/).
 
 ![The Live page: one agent blocked with a needs-review flag, another building a pricing page](docs/live.jpg)
 
@@ -27,7 +27,7 @@ The first run asks what to download:
 |---|---|---|
 | starter | Popular skills, components, effects and icons | about 160 MB |
 | skills | Every agent skill in the list | about 750 MB |
-| everything | All 201 libraries | about 7 GB |
+| everything | All 200 libraries | about 7 GB |
 
 Then the dashboard opens in your browser. Next time, the same command only opens the dashboard.
 
